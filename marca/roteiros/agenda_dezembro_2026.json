@@ -1,0 +1,17 @@
+{"nome":"agenda_dezembro_2026","paleta":"padrao","rodape_final":"Salve e envie para quem tem empresa",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"Agenda · Dezembro 2026","titulo":"Dezembro tem pegadinha: <em>o dia 20 cai num domingo.</em>","texto":"Salve a agenda da sua empresa e veja o que adianta e o que passa para depois."},
+{"tipo":"conteudo","fundo":"claro","tag":"Folha e eSocial","titulo":"Primeiras datas <em>do mês.</em>","blocos":[
+ {"tabela":[["Sexta, 4/12","Salário de novembro"],["Terça, 15/12","eSocial da folha de novembro"]]},
+ {"nota":"O 5º dia útil seria sábado, 5/12, e banco não compensa no sábado: pague até sexta, 4/12."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Sexta, 18/12","titulo":"O dia que <em>pesa no caixa.</em>","blocos":[
+ {"tabela":[["INSS e IRRF","Da folha de novembro"],["FGTS de novembro","Com a 1ª parcela do 13º"],["13º salário","2ª parcela e INSS do 13º"]]},
+ {"caixa_dourada":"Por que sexta","texto":"Como o dia 20 é domingo, <b>folha e FGTS adiantam</b> para sexta, 18/12."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Guias de imposto","titulo":"Só o DAS <em>passa para segunda.</em>","blocos":[
+ {"tabela":[["Segunda, 21/12","DAS do Simples Nacional e DAS do MEI"],["Quinta, 24/12","PIS e Cofins do Lucro Presumido (25 é Natal)"]]},
+ {"caixa":"Erro comum","texto":"Achar que <b>tudo</b> passa para segunda. Só o DAS passa; folha e FGTS adiantam."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"O que fazer agora","titulo":"Organize <em>o caixa de dezembro.</em>","blocos":[
+ {"tabela":[["1","Separe o 13º e as guias até sexta, 18/12"],["2","Confira se o eSocial de novembro já foi enviado"],["Janeiro","FGTS da 2ª parcela do 13º até quarta, 20/01/2027"]]},
+ {"nota":"Base: Lei 8.036/1990, Lei 8.620/1993, Lei 4.749/1965, LC 123/2006, Res. CGSN 140/2018, Agenda Tributária da Receita e CLT, art. 459. Conteúdo informativo."}]},
+{"tipo":"cta","titulo":"Quer passar dezembro <em>sem susto no caixa?</em>","texto":"A Corrêa Sales organiza a folha, as guias e o 13º da sua empresa.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}

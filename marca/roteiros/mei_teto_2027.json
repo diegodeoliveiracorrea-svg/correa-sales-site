@@ -1,0 +1,18 @@
+{"nome":"mei_teto_2027","paleta":"padrao","rodape_final":"Salve e envie para quem tem MEI",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"MEI · 2027","titulo":"Tem MEI? Em 2027 o limite sobe <em>para R$ 110 mil por ano.</em>","texto":"E você vai poder ter até 2 funcionários. Vale a partir de sexta, 1º de janeiro de 2027."},
+{"tipo":"conteudo","fundo":"claro","tag":"O que muda","titulo":"As regras <em>de 2027.</em>","blocos":[
+ {"tabela":[["Limite anual","De R$ 81 mil para R$ 110 mil"],["Abriu o MEI em 2027","R$ 9.166,67 por mês de atividade"],["Funcionários","Até 2"]]},
+ {"nota":"Até quinta, 31/12, continuam valendo R$ 81 mil e 1 funcionário."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Funcionários","titulo":"Salário fixo, <em>sem extras.</em>","blocos":[
+ {"caixa_dourada":"Pode","texto":"Cada funcionário com <b>1 salário mínimo ou o piso da categoria</b>."},
+ {"caixa":"Não pode","texto":"<b>Comissão, gorjeta, gratificação ou abono</b> para o funcionário descumpre a regra."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Passou de R$ 81 mil em 2026?","titulo":"Veja <em>em qual faixa</em> você fica.","blocos":[
+ {"tabela":[["Até R$ 97.200","Continua no MEI em 2027, sem pedir nada"],["De R$ 97.200 a R$ 110 mil","Pode pedir a volta ao MEI em janeiro"],["Acima de R$ 110 mil","Não volta ao MEI em 2027"]]}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Atenção","titulo":"O excesso de 2026 <em>precisa ser acertado.</em>","blocos":[
+ {"caixa_dourada":"Em todos os casos","texto":"O imposto sobre o que passou de <b>R$ 81 mil em 2026</b> precisa ser acertado."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"O que fazer agora","titulo":"Faça a conta <em>antes de janeiro.</em>","blocos":[
+ {"tabela":[["1","Some o faturamento de janeiro a novembro"],["2","Estime dezembro e veja sua faixa"],["3","2º funcionário só a partir de janeiro, com salário fixo"]]},
+ {"nota":"Base: LC nº 238/2026 (arts. 2º e 18-C) e Resolução CGSN nº 198/2026 (DOU de 25/11/2026). Conteúdo informativo."}]},
+{"tipo":"cta","titulo":"Quer saber <em>em qual faixa</em> o seu MEI fica?","texto":"A Corrêa Sales confere o faturamento e o que muda em 2027.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}
