@@ -3,18 +3,18 @@
 Este é o padrão oficial dos posts. Qualquer pessoa ou agente que for criar arte segue este arquivo.
 
 <!-- DIRETRIZES-INICIO -->
-## 0. Diretrizes de conteúdo da semana (Líder de marketing, 28/11/2026)
+## 0. Diretrizes de conteúdo da semana (Líder de marketing, 30/11/2026)
 
-Valem para posts, cards de compartilhar e Reels. Atualizadas toda segunda pela rotina "Líder de marketing".
+Valem para posts, cards de compartilhar e Reels de 30/11 a 06/12. Atualizadas toda segunda pela rotina "Líder de marketing".
 
-- Público da semana: quem tem funcionário (13º, escala 5x2 em 16/12) e empresas do Simples e do Lucro Presumido se preparando para 2027. MEI no máximo 1 vez.
-- O que rende: post prático com data e dia da semana, ou com a conta em reais, e uma ação clara para o dono ("o que fazer esta semana"). Disputa na Justiça e alíquota sem ação para o dono rendem pouco.
-- Gancho: 1ª linha e capa falam com o dono na 2ª pessoa e citam o público ("Tem funcionário?", "Sua empresa no Simples"). Sem siglas na capa.
-- Toda peça pede envio ou salvamento e tem o card de compartilhar com mensagem para o WhatsApp. O alcance cresce quando o post circula fora do Instagram.
-- Busca e IA: o texto responde a pergunta do dono logo no começo (quem, o quê, até quando), com o nome da cidade quando fizer sentido. É o formato que o Google e as IAs citam.
-- Horário: posts às 12h; Reels às 18h30.
-- Reels da semana (sai na quinta, 03/12; não repete o Reels da escala 5x2): 2ª parcela do 13º. Gancho de 3 s: "A 2ª parcela do 13º vence antes do dia 20." Cenas: prazo até sexta, 18/12, porque o dia 20 cai num domingo; INSS e IR descontados nessa parcela; demissão em dezembro: FGTS do 13º junto com a rescisão.
-- Teste da semana: comparar o alcance dos posts com e sem compartilhamento no status do WhatsApp pelos sócios.
+- Público: quem tem funcionário (2ª parcela do 13º até sex 18/12; escala 5x2 em qua 16/12), empresas do Simples (fim do regime de caixa em 2027) e do Lucro Presumido (LC 239). MEI já sai na ter 01/12: não repetir na semana.
+- Legenda CURTA, no máximo 600 caracteres: gancho + 3 linhas + "o que fazer" + CTA. Base legal só no último card. Dado: legendas curtas (16 e 17/11) alcançaram 23 a 25 contas com 2 envios; as longas (24 a 26/11) ficaram em 8 a 16 com 1.
+- Salvamento está em 0 desde 16/11: todo carrossel fecha com um card "checklist para salvar" (3 itens com data e dia da semana) e pede "Salve" já no 2º card.
+- Gancho: 2ª pessoa citando o público ("Tem funcionário?", "Vende parcelado no Simples?"). Sem siglas na capa.
+- Pilares que faltam no mês: Dúvida de 1 minuto e Quem cuida da sua empresa (sócios, rotina do escritório, sem depoimento de cliente). Pelo menos 1 de cada nesta semana.
+- Horário: posts às 12h (seg a qui); Reels às 18h30; story do post às 13h, nunca à noite.
+- Reels da semana (qui 03/12, 18h30, até 30 s, legenda na tela): 2ª parcela do 13º. Gancho de 3 s: "A 2ª parcela do 13º vence antes do dia 20." Cenas: 1) pague até sex 18/12, porque o dia 20 cai num domingo; 2) nesta parcela saem o INSS e o IR (ex.: salário de R$ 3.000); 3) demissão em dezembro: FGTS do 13º vai junto com a rescisão. Fecho: "Manda DIAGNÓSTICO no direct."
+- Teste da semana: legenda curta nos posts de qua 02/12 e qui 03/12 contra a média de 11,75 contas dos posts longos de 24 a 26/11. Medir alcance, envios e salvamentos 48 h depois.
 - Evitar: superlativos, promessas, preços e comparação com outros escritórios (NBC PG 01).
 <!-- DIRETRIZES-FIM -->
 
