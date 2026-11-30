@@ -12,3 +12,13 @@
 - Sem links quebrados; sitemap completo; JSON-LD válido em todas as páginas.
 - Pendente: Perfil da Empresa no Google existe (ligado ao Metricool) mas não aparece na busca de lugares e tem zero visualizações. Verificação, categoria e área de atendimento a conferir pelos sócios ou pelo Claude no Chrome. E-mail com a mensagem de pedido de avaliação enviado em 28/11.
 - Na próxima auditoria: dar mais links internos para blog-split-payment, blog-comercio-cesta-basica-cashback e o boletim nº 1.
+
+## 30/11/2026
+- Gargalo: alcance por post (média 11,75 contas, meta 80; 0 salvamento desde 16/11) e contato → diagnóstico (Mariana, 26/11, sem diagnóstico marcado). 1 avaliação no Google (meta 10 venceu hoje). 86 seguidores; 1 clique no WhatsApp pelo site em 7 dias.
+- Semana anterior: avaliações não chegaram; auditoria de SEO publicada (28/11); teste do status do WhatsApp sem dado.
+- Mercado: core update do Google 10 a 24/11 e outro pré-anunciado para dezembro (relato Trek) → manter páginas que respondem a pergunta no início; Instagram proteção de Reels (17/11, teste) e vídeos longos "Features" (teste) → ignorar; botão de WhatsApp no painel local do Google (relato) e seção de credenciais no Sobre do Facebook (relato) → testar; CFC sem novidade de publicidade.
+- Diretrizes: legenda até 600 caracteres, card final "checklist para salvar", pilares Dúvida de 1 minuto e Quem cuida da sua empresa, story às 13h, Reels da 2ª parcela do 13º na qui 03/12.
+- Feito: playbook comercial v1 no projeto (claude/playbook-comercial.md).
+- Pedidos: marcar o diagnóstico da Mariana; pedir avaliação aos 10 clientes; ok nas pautas de 02 e 03/12 (fila vazia de 02 a 06/12).
+- Aula: como responder um DIAGNÓSTICO no direct (3 mensagens).
+- Conferir em 07/12: alcance dos posts curtos de 02 e 03/12 (> 11,75?), 1º salvamento, Reels do 13º publicado com áudio, avaliações, diagnóstico da Mariana. 07/12 é 1ª segunda do mês: auditoria de SEO e IA.
