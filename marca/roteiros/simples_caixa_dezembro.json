@@ -1,0 +1,21 @@
+{"nome":"simples_caixa_dezembro","paleta":"padrao","rodape_final":"Salve e envie para quem vende parcelado no Simples",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"Simples Nacional · Dezembro","titulo":"Vende parcelado? <em>O que falta receber pode entrar no imposto de dezembro.</em>","texto":"Vale para a sua empresa no Simples que paga imposto só quando recebe. Veja a conta e o que fazer."},
+{"tipo":"conteudo","fundo":"claro","tag":"O que muda","titulo":"O imposto “quando recebe” <em>acaba em 2027.</em>","blocos":[
+ {"caixa":"Até 31/12/2026","texto":"Quem optou pelo <b>regime de caixa</b> paga o Simples sobre o que <b>recebeu</b> no mês."},
+ {"caixa_dourada":"A partir de 1º de janeiro de 2027","texto":"O imposto passa a ser calculado sobre o que você <b>vendeu e faturou</b>, com a nota emitida."},
+ {"nota":"📌 Salve este post: você vai precisar dele em 31/12."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"A regra de transição","titulo":"O que está a receber <em>vai para dezembro.</em>","blocos":[
+ {"tabela":[["Vendas até 31/12/2026 ainda não recebidas","Entram na apuração de dezembro"],["Quando o cliente pagar, em 2027","Sem nova tributação"]]},
+ {"caixa":"Na prática","texto":"Boleto, crediário e parcelas de 2027 de vendas feitas até 31/12 <b>somam no DAS de dezembro</b>."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"A conta em reais","titulo":"Exemplo: <em>o DAS sobe 75%.</em>","blocos":[
+ {"tabela":[["Recebido em dezembro","R$ 40.000"],["A receber em 31/12","R$ 30.000"],["DAS sem a regra (6%)","R$ 2.400"],["DAS com a regra (6%)","R$ 4.200"]]},
+ {"nota":"Exemplo simplificado, com alíquota efetiva de 6%. A sua depende do anexo e do faturamento dos últimos 12 meses."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Checklist para salvar","titulo":"O que fazer <em>agora.</em>","blocos":[
+ {"tabela":[["Já","Confirme com o contador se a empresa está no regime de caixa"],["Quinta, 31/12","Liste tudo o que ainda falta receber, cliente por cliente"],["Quarta, 20/01/2027","Vence o DAS de dezembro: deixe o valor separado no caixa"]]}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Base legal","titulo":"De onde <em>vem a regra.</em>","blocos":[
+ {"caixa":"Norma","texto":"<b>Resolução CGSN nº 196, de 16/11/2026</b>, que adapta o Simples Nacional à Reforma Tributária."},
+ {"caixa":"Também muda","texto":"A Defis de 2026 vai até <b>quarta, 31/03/2027</b>, e as tabelas do Simples passam a separar IBS e CBS em 2027."},
+ {"nota":"Fontes: Receita Federal e Secom (25/11/2026). Conteúdo informativo, não substitui a análise do seu caso."}]},
+{"tipo":"cta","titulo":"Quer saber quanto <em>vai pesar no seu caixa?</em>","texto":"A Corrêa Sales levanta o que a sua empresa tem a receber e calcula o DAS de dezembro antes do susto.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}

@@ -1,0 +1,12 @@
+{
+ "nome": "simples_caixa_dezembro_compartilhar",
+ "paleta": "padrao",
+ "tag": "Simples · Dezembro",
+ "titulo": "Vende parcelado? <em>O que falta receber vai para dezembro.</em>",
+ "itens": [
+  "<b>Quinta, 31/12:</b> liste o que falta receber",
+  "Entra no <b>DAS de dezembro</b>, pago em 20/01",
+  "Depois, <b>não paga de novo</b>"
+ ],
+ "rodape": "Salve e envie para quem vende parcelado no Simples"
+}
