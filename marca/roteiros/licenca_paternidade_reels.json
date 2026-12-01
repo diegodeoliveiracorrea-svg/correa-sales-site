@@ -1,0 +1,23 @@
+{
+  "nome": "licenca_paternidade_reels",
+  "cenas": [
+    {"tipo": "capa", "fundo": "escuro", "tag": "Licença-paternidade · 1º de janeiro",
+     "titulo": "Tem funcionário?<br>A licença-paternidade <em>dobra em janeiro.</em>",
+     "caixa": {"rotulo": "Faltam", "contar": 30, "sufixo": " dias", "nota": "até 01/01/2027"},
+     "fala": "Tem funcionário? Em janeiro, a licença-paternidade dobra."},
+    {"tipo": "tabela", "fundo": "claro", "tag": "O novo prazo", "titulo": "De 5 para 10 dias<br><em>e vai subir mais.</em>",
+     "linhas": [["Até 31/12/2026", "5 dias"], ["Em 2027", "10 dias"], ["Em 2028", "15 dias"], ["Em 2029, com meta fiscal", "20 dias"]],
+     "fala": "Passa de cinco para dez dias em dois mil e vinte e sete, e para quinze em dois mil e vinte e oito."},
+    {"tipo": "tabela", "fundo": "escuro", "tag": "Quem paga", "titulo": "A empresa paga<br><em>e o INSS devolve.</em>",
+     "linhas": [["Empresa", "Paga o salário"], ["INSS", "Reembolsa a empresa"], ["Empregado de MEI", "INSS paga direto"]],
+     "fala": "A empresa paga o salário e o INSS reembolsa. No MEI, o INSS paga direto."},
+    {"tipo": "lista", "fundo": "claro", "tag": "Fique atento", "titulo": "O que muda<br><em>na rotina.</em>",
+     "itens": ["Aviso do pai com 30 dias de antecedência", "Sem demissão até 1 mês após a licença", "Vale também para adoção"],
+     "fala": "O pai avisa com trinta dias e não pode ser demitido até um mês depois da licença."},
+    {"tipo": "cta", "titulo": "Quer deixar a folha<br><em>pronta para 2027?</em>",
+     "texto": "A Corrêa Sales ajusta a folha da sua empresa às novas regras.",
+     "botao": "MANDA DIAGNÓSTICO NO DIRECT",
+     "base": "Base: Lei 15.371/2026. Conteúdo informativo, não substitui a análise do seu caso.",
+     "fala": "Manda DIAGNÓSTICO no direct da Corrêa Sales."}
+  ]
+}
