@@ -1,0 +1,27 @@
+{
+  "nome": "simples_caixa_reels",
+  "cenas": [
+    {"tipo": "capa", "fundo": "escuro", "tag": "Simples Nacional · 31 de dezembro",
+     "titulo": "Vende parcelado no Simples?<br>O DAS de dezembro <em>pode vir bem mais alto.</em>",
+     "caixa": {"rotulo": "Faltam", "contar": 28, "sufixo": " dias", "nota": "até 31/12/2026"},
+     "fala": "Vende parcelado no Simples? O DAS de dezembro pode vir bem mais alto."},
+    {"tipo": "tabela", "fundo": "claro", "tag": "O que muda", "titulo": "O imposto “quando recebe”<br><em>acaba em 2027.</em>",
+     "linhas": [["Até 31/12/2026", "Sobre o que recebe"], ["A partir de 2027", "Sobre o que fatura"]],
+     "fala": "O regime de caixa acaba: no ano que vem, o imposto é sobre o que você fatura."},
+    {"tipo": "tabela", "fundo": "escuro", "tag": "A regra de transição", "titulo": "O que falta receber<br><em>entra em dezembro.</em>",
+     "linhas": [["A receber em 31/12", "DAS de dezembro"], ["Recebido em 2027", "Sem novo imposto"]],
+     "fala": "O que você vendeu e não recebeu até o fim do ano entra no DAS de dezembro."},
+    {"tipo": "valor", "fundo": "claro", "tag": "Exemplo: R$ 30 mil a receber", "titulo": "O DAS de dezembro<br><em>sobe 75%.</em>",
+     "rotulo": "DAS de dezembro (alíquota de 6%)", "de": 2400, "para": 4200, "formato": "moeda", "selo": "+75%",
+     "nota": "Recebido em dezembro: R$ 40 mil. Exemplo simplificado.",
+     "fala": "Com trinta mil a receber, o DAS vai de dois mil e quatrocentos para quatro mil e duzentos."},
+    {"tipo": "lista", "fundo": "escuro", "tag": "O que fazer agora", "titulo": "Prepare o caixa<br><em>de janeiro.</em>",
+     "itens": ["Confirme se a empresa está no regime de caixa", "Liste o que falta receber em 31/12", "Separe o DAS que vence em 20/01/2027"],
+     "fala": "Liste o que falta receber e separe o dinheiro até vinte de janeiro."},
+    {"tipo": "cta", "titulo": "Quer saber quanto<br><em>vai pesar no seu caixa?</em>",
+     "texto": "A Corrêa Sales calcula o DAS de dezembro da sua empresa antes do susto.",
+     "botao": "MANDA DIAGNÓSTICO NO DIRECT",
+     "base": "Base: Resolução CGSN nº 196/2026. Conteúdo informativo, não substitui a análise do seu caso.",
+     "fala": "Manda DIAGNÓSTICO no direct da Corrêa Sales."}
+  ]
+}
