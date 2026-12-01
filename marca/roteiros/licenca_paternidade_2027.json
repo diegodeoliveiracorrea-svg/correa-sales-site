@@ -1,0 +1,22 @@
+{"nome":"licenca_paternidade_2027","paleta":"padrao","rodape_final":"Salve e envie para quem tem funcionário",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"Quem tem funcionário · 2027","titulo":"Funcionário vai ser pai? <em>A licença dobra em 1º de janeiro de 2027.</em>","texto":"Passa de 5 para 10 dias, com salário-paternidade pago pela Previdência. Veja o que muda na sua empresa."},
+{"tipo":"conteudo","fundo":"claro","tag":"O que muda","titulo":"De 5 para <em>10 dias.</em>","blocos":[
+ {"tabela":[["Hoje","5 dias"],["A partir de 1º/01/2027","10 dias"],["A partir de 1º/01/2028","15 dias"],["A partir de 1º/01/2029","20 dias*"]]},
+ {"nota":"* Os 20 dias dependem do cumprimento da meta fiscal. Vale para nascimento e adoção."},
+ {"nota":"📌 Salve este post: você vai precisar dele quando alguém da equipe avisar."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Quem paga","titulo":"A empresa paga <em>e é reembolsada.</em>","blocos":[
+ {"caixa":"Salário-paternidade","texto":"A empresa paga os dias ao empregado e recebe o valor de volta da <b>Previdência</b>, como já acontece no salário-maternidade."},
+ {"caixa_dourada":"A conta em reais","texto":"Salário de R$ 3.000: 10 dias = <b>R$ 1.000</b>, pagos pela empresa e reembolsados."},
+ {"nota":"A forma e o prazo do reembolso ainda dependem de regulamento."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Regras para o dono","titulo":"O que muda <em>na rotina.</em>","blocos":[
+ {"tabela":[["Aviso do empregado","30 dias antes, com atestado"],["Estabilidade","Da licença até 1 mês depois"],["Filho com deficiência","Mais 1/3 dos dias"],["Internação ligada ao parto","A licença é prorrogada"]]},
+ {"nota":"Se a demissão impedir a licença depois do aviso, a empresa paga indenização em dobro do período."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Checklist para salvar","titulo":"O que fazer <em>agora.</em>","blocos":[
+ {"tabela":[["Até sexta, 18/12","Saiba quem da equipe espera filho ou adoção em 2027"],["Quinta, 31/12","Ajuste a folha e o controle de afastamentos"],["Sexta, 1º/01/2027","A licença de 10 dias passa a valer"]]}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Base legal","titulo":"De onde <em>vem a regra.</em>","blocos":[
+ {"caixa":"Norma","texto":"<b>Lei nº 15.371, de 31/03/2026</b> (Diário Oficial de 01/04/2026), em vigor em <b>1º/01/2027</b>."},
+ {"caixa":"Empresa Cidadã","texto":"Quem participa do programa segue com <b>15 dias a mais</b>, além do período da lei."},
+ {"nota":"Fonte: texto da lei (Câmara dos Deputados) e Casa Civil. Conteúdo informativo, não substitui a análise do seu caso."}]},
+{"tipo":"cta","titulo":"Tem funcionário? <em>A gente ajusta a sua folha para 2027.</em>","texto":"A Corrêa Sales cuida da folha, do eSocial e dos afastamentos para você não ser pego de surpresa.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}
