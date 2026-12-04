@@ -1,0 +1,22 @@
+{"nome":"icms_rj_regularizacao","paleta":"padrao","rodape_final":"Salve e envie para quem tem comércio no Rio",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"ICMS no Rio · Dezembro","titulo":"Sua empresa deve ICMS no Rio? <em>Dá para tirar 95% dos juros e da multa.</em>","texto":"Vale para loja, comércio e indústria com imposto estadual atrasado. O pedido vai só até quarta-feira, 23 de dezembro."},
+{"tipo":"conteudo","fundo":"claro","tag":"O que é","titulo":"Um programa <em>só para quem paga à vista.</em>","blocos":[
+ {"caixa":"Quais dívidas entram","texto":"<b>ICMS e FECP</b> com fato gerador até <b>30/04/2026</b>, em dívida ativa ou não, inclusive auto de infração."},
+ {"caixa_dourada":"O desconto","texto":"<b>95% dos juros e das multas.</b> Na multa isolada por obrigação acessória, 80%. O imposto em si não tem desconto."},
+ {"nota":"📌 Salve este post para não perder as datas."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"A conta em reais","titulo":"Exemplo: <em>de R$ 16 mil para R$ 10,3 mil.</em>","blocos":[
+ {"tabela":[["ICMS atrasado","R$ 10.000"],["Juros e multa","R$ 6.000"],["Desconto de 95%","− R$ 5.700"],["Você paga à vista","R$ 10.300"]]},
+ {"nota":"Exemplo simplificado. O valor real sai do extrato de débitos da Sefaz-RJ ou da PGE-RJ."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Antes de aderir","titulo":"Precisa ter <em>caixa em dezembro.</em>","blocos":[
+ {"caixa":"Pagamento","texto":"Em <b>parcela única</b>, em dinheiro, até 5 dias úteis depois do pedido e no máximo até <b>quarta, 30/12</b>."},
+ {"caixa":"Em troca","texto":"A empresa <b>confessa o débito</b> e desiste de defesas e ações sobre ele."},
+ {"caixa":"Empresa do Simples","texto":"Entra o ICMS pago por <b>guia estadual</b> (substituição tributária, diferencial de alíquota, auto de infração). O ICMS do DAS fica com a Receita Federal."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Checklist para salvar","titulo":"O que fazer <em>agora.</em>","blocos":[
+ {"tabela":[["Esta semana","Levante o ICMS em atraso na Sefaz-RJ e na PGE-RJ"],["Quarta, 23/12","Último dia para fazer o pedido"],["Quarta, 30/12","Último dia para pagar a guia à vista"]]}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Base legal","titulo":"De onde <em>vem a regra.</em>","blocos":[
+ {"caixa":"Normas","texto":"<b>Lei Complementar estadual nº 234/2026</b>, <b>Decreto nº 50.569/2026</b> e Resolução Conjunta Sefaz/PGE nº 78/2026, publicados no Diário Oficial do RJ em dezembro."},
+ {"caixa":"Onde pedir","texto":"Débito não inscrito: <b>Sefaz-RJ</b>, pelo Fisco Fácil. Débito em dívida ativa: <b>PGE-RJ</b>."},
+ {"nota":"Conteúdo informativo, não substitui a análise do seu caso."}]},
+{"tipo":"cta","titulo":"Quer saber quanto <em>a sua empresa economiza?</em>","texto":"A Corrêa Sales levanta os débitos de ICMS da sua empresa e faz a conta antes do prazo.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}

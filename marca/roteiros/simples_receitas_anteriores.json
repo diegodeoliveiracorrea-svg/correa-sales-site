@@ -1,0 +1,22 @@
+{"nome":"simples_receitas_anteriores","paleta":"padrao","rodape_final":"Salve e envie para quem entra no Simples em 2027",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"Simples Nacional · 2027","titulo":"Sua empresa entra no Simples em janeiro? <em>Confira o faturamento até 18 de dezembro.</em>","texto":"Vale para quem pediu o Simples para 2027 e para o MEI que passou do limite em 2026. Um número errado muda o imposto do ano inteiro."},
+{"tipo":"conteudo","fundo":"claro","tag":"O que é","titulo":"A Receita já preencheu <em>os seus números.</em>","blocos":[
+ {"caixa":"Onde","texto":"No PGDAS-D, módulo <b>Receitas Anteriores à Opção</b>, no Portal do Simples Nacional."},
+ {"caixa_dourada":"O que conferir","texto":"<b>Faturamento e folha de salários</b> de dezembro de 2025 a novembro de 2026, mês a mês."},
+ {"nota":"📌 Salve este post: o prazo cai num domingo."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Quem precisa","titulo":"Quem começa no Simples <em>em 1º de janeiro de 2027.</em>","blocos":[
+ {"tabela":[["Não era do Simples em 2026","Confere"],["Ficou no Simples só parte de 2026","Confere"],["MEI desenquadrado em 2026","Confere"],["No Simples desde a abertura, em 2026","Não precisa"]]}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Por que importa","titulo":"Esses números <em>definem a alíquota de 2027.</em>","blocos":[
+ {"caixa":"Faturamento de 12 meses","texto":"Define a <b>faixa e a alíquota do Simples</b> no começo de 2027."},
+ {"caixa":"Folha de 12 meses","texto":"Define o <b>Fator R</b> de quem presta serviço: a diferença entre o Anexo III e o Anexo V, mais caro."},
+ {"caixa_dourada":"Se não fizer nada","texto":"Valem os números <b>pré-preenchidos</b> pela Receita, mesmo se estiverem errados."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"A conta em reais","titulo":"Exemplo: <em>um pró-labore que faltou.</em>","blocos":[
+ {"tabela":[["Faturamento de 12 meses","R$ 360.000"],["Folha certa, com pró-labore","R$ 108.000 (30%)"],["Folha pré-preenchida, sem 2 meses","R$ 90.000 (25%)"]]},
+ {"caixa_dourada":"Resultado","texto":"Com 30%, a empresa fica no <b>Anexo III</b>. Com 25%, cai no <b>Anexo V</b> e paga mais."},
+ {"nota":"Exemplo simplificado de prestador de serviço sujeito ao Fator R (mínimo de 28%)."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Checklist para salvar","titulo":"O que fazer <em>agora.</em>","blocos":[
+ {"tabela":[["Já","Compare o módulo com as notas emitidas e a folha"],["Sexta, 18/12","Corrija o que estiver errado (o prazo é domingo, 20/12)"],["Quarta, 20/01/2027","Informe o faturamento e a folha de dezembro de 2026"]]},
+ {"nota":"Base: Resolução CGSN nº 140/2018, arts. 144-D e 144-E, incluídos pela Resolução CGSN nº 190/2026. Conteúdo informativo, não substitui a análise do seu caso."}]},
+{"tipo":"cta","titulo":"Vai entrar no Simples <em>em janeiro?</em>","texto":"A Corrêa Sales confere o faturamento e a folha que a Receita preencheu e corrige antes do prazo.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}
