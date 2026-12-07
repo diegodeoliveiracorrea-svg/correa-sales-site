@@ -1,0 +1,156 @@
+{
+ "nome": "ferias_coletivas_2026",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem funcionário",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Quem tem funcionário",
+   "titulo": "Para dar férias coletivas em 28 de dezembro, <em>avise até sexta, 11 de dezembro.</em>",
+   "texto": "A lei pede 15 dias de antecedência. Para sua loja ou empresa parar depois do Natal, o aviso sai nesta semana."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O prazo",
+   "titulo": "Conte 15 dias <em>antes do início.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Começa na segunda, 28/12",
+       "Avise até sexta, 11/12"
+      ],
+      [
+       "Começa na segunda, 04/01",
+       "Avise até sexta, 18/12"
+      ]
+     ]
+    },
+    {
+     "caixa": "Por que sexta",
+     "texto": "Nos dois casos, os 15 dias caem num <b>domingo</b> (13/12 e 20/12). Antecipe e guarde o comprovante."
+    },
+    {
+     "nota": "Cada período de férias coletivas tem no mínimo 10 dias corridos, em até 2 períodos por ano."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Quem avisar",
+   "titulo": "Empresa pequena <em>também avisa.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Sindicato dos empregados",
+       "Avisa"
+      ],
+      [
+       "Aviso afixado no local de trabalho",
+       "Afixa"
+      ],
+      [
+       "Ministério do Trabalho: ME e EPP",
+       "Dispensada"
+      ],
+      [
+       "Ministério do Trabalho: demais empresas",
+       "Avisa"
+      ]
+     ]
+    },
+    {
+     "nota": "ME: microempresa. EPP: empresa de pequeno porte. Confira também a convenção coletiva da categoria."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "A conta em reais",
+   "titulo": "Exemplo: 3 funcionários, <em>10 dias de férias.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Salário de cada um",
+       "R$ 2.100,00"
+      ],
+      [
+       "10 dias de férias",
+       "R$ 700,00"
+      ],
+      [
+       "1/3 de férias",
+       "R$ 233,33"
+      ],
+      [
+       "Total por funcionário",
+       "R$ 933,33"
+      ]
+     ]
+    },
+    {
+     "caixa_dourada": "Separe no caixa",
+     "texto": "<b>R$ 2.800,00</b> pelos 3, até quinta, 24/12. E a 2ª parcela do 13º vence antes: sexta, 18/12."
+    },
+    {
+     "nota": "Valores brutos, sem médias de horas extras e comissões, descontos e FGTS."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Cuidado",
+   "titulo": "Dois erros <em>que dão problema.</em>",
+   "blocos": [
+    {
+     "caixa": "Começar no dia errado",
+     "texto": "Férias não começam nos <b>2 dias antes de feriado ou da folga semanal</b>. Evite 23, 24, 30 e 31 de dezembro."
+    },
+    {
+     "caixa": "Esquecer quem é novo na empresa",
+     "texto": "Quem tem menos de 12 meses tira <b>férias proporcionais</b>, e a contagem do período recomeça. Se a parada for maior que o direito dele, calcule antes com o contador."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "Para parar <em>em 28 de dezembro.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Sexta, 11/12",
+       "Avise o sindicato e afixe o aviso"
+      ],
+      [
+       "Sexta, 18/12",
+       "Pague a 2ª parcela do 13º"
+      ],
+      [
+       "Quinta, 24/12",
+       "Pague as férias + 1/3 (o limite, 26/12, cai no sábado)"
+      ]
+     ]
+    },
+    {
+     "nota": "Base: CLT, arts. 134, § 3º, 139, 140 e 145; Lei Complementar nº 123/2006, art. 51, V. Conteúdo informativo, não substitui a análise do seu caso."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Sua empresa vai parar <em>no fim do ano?</em>",
+   "texto": "A Corrêa Sales confere as datas, prepara os avisos e calcula as férias da sua equipe.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}
