@@ -31,5 +31,5 @@
 - Auditoria de SEO: 0 de 5 buscas (ferramenta de pesquisa, sem o mapa); sem link quebrado, JSON-LD válido. Prévia previa/seo-2026-12 aguardando ok: artigos da 5x2 e do MEI atualizados, links internos, descrições, sitemap, llms.txt e pastas internas fora do site.
 - Atenção: o repositório é público. Nunca escrever aqui nome de cliente ou de contato.
 - Pedidos: ok na prévia; mensagem aos 10 clientes e retorno ao contato de 26/11; áudio do Reels até qua 09/12, 16h.
-- Aula: gravar a voz do Reels no celular.
+- Aula: gravar um story de 15 segundos no celular (ICMS do RJ).
 - Conferir em 14/12: alcance com 5 hashtags, carrossel das 18h30 (> 8,5?), Reels com áudio, STF e 5x2, avaliações, prévia publicada, decisão sobre o repositório.
