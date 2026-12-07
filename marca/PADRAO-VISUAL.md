@@ -3,18 +3,18 @@
 Este é o padrão oficial dos posts. Qualquer pessoa ou agente que for criar arte segue este arquivo.
 
 <!-- DIRETRIZES-INICIO -->
-## 0. Diretrizes de conteúdo da semana (Líder de marketing, 30/11/2026)
+## 0. Diretrizes de conteúdo da semana (Líder de marketing, 07/12/2026)
 
-Valem para posts, cards de compartilhar e Reels de 30/11 a 06/12. Atualizadas toda segunda pela rotina "Líder de marketing".
-
-- Público: quem tem funcionário (2ª parcela do 13º até sex 18/12; escala 5x2 em qua 16/12), empresas do Simples (fim do regime de caixa em 2027) e do Lucro Presumido (LC 239). MEI já sai na ter 01/12: não repetir na semana.
-- Legenda CURTA, no máximo 600 caracteres: gancho + 3 linhas + "o que fazer" + CTA. Base legal só no último card. Dado: legendas curtas (16 e 17/11) alcançaram 23 a 25 contas com 2 envios; as longas (24 a 26/11) ficaram em 8 a 16 com 1.
-- Salvamento está em 0 desde 16/11: todo carrossel fecha com um card "checklist para salvar" (3 itens com data e dia da semana) e pede "Salve" já no 2º card.
-- Gancho: 2ª pessoa citando o público ("Tem funcionário?", "Vende parcelado no Simples?"). Sem siglas na capa.
-- Pilares que faltam no mês: Dúvida de 1 minuto e Quem cuida da sua empresa (sócios, rotina do escritório, sem depoimento de cliente). Pelo menos 1 de cada nesta semana.
-- Horário: posts às 12h (seg a qui); Reels às 18h30; story do post às 13h, nunca à noite.
-- Reels da semana (qui 03/12, 18h30, até 30 s, legenda na tela): 2ª parcela do 13º. Gancho de 3 s: "A 2ª parcela do 13º vence antes do dia 20." Cenas: 1) pague até sex 18/12, porque o dia 20 cai num domingo; 2) nesta parcela saem o INSS e o IR (ex.: salário de R$ 3.000); 3) demissão em dezembro: FGTS do 13º vai junto com a rescisão. Fecho: "Manda DIAGNÓSTICO no direct."
-- Teste da semana: legenda curta nos posts de qua 02/12 e qui 03/12 contra a média de 11,75 contas dos posts longos de 24 a 26/11. Medir alcance, envios e salvamentos 48 h depois.
+Valem para posts, cards de compartilhar e Reels de 07 a 13/12. Atualizadas toda segunda pela rotina "Líder de marketing".
+- Públicos: quem tem funcionário (escala 5x2 na qua 16/12; 2ª parcela do 13º até sex 18/12), comércio com ICMS atrasado no RJ (pedido até qua 23/12) e quem pensa em trocar de contador em janeiro.
+- Gancho: AFIRMAÇÃO com prazo em dias ou valor em reais, sem abrir com pergunta. Dado de 30/11 a 03/12: "Faltam 16 dias" fez 122 contas (Reels) e a Agenda, 15; os 4 que abriram com pergunta fizeram de 3 a 13.
+- Hashtags: NO MÁXIMO 5, só #saojoaodemeriti #duquedecaxias #belfordroxo #baixadafluminense #riodejaneiro (limite de 5 por post noticiado desde dez/2025; usávamos 10 ou 11). O tema vai escrito na 1ª linha da legenda.
+- Legenda até 600 caracteres: não aumentou o alcance (13 e 3 contas), mas fica pela clareza. Último card = checklist para salvar, 3 itens com data e dia da semana.
+- Pilares: Faz a conta (13º) e Quem cuida da sua empresa (documentos para trocar de contador em janeiro). Prazo que vale dinheiro já tem 2 posts (07 e 08/12): não repetir.
+- Ritmo: seg, ter, qua, qui e sex; não deixar 3 dias sem post. Carrossel às 12h; Reels às 18h30; story do post às 13h.
+- Teste da semana: 1 carrossel às 18h30 (sex 11/12, conta do 13º) contra a média de 8,5 contas dos 4 das 12h. Medir alcance, envios e salvamentos 48 h depois.
+- Reels (qui 10/12, 18h30, 20 a 30 s, legenda na tela). Gancho de 3 s: "Faltam 6 dias: a hora extra da sua equipe vai ficar mais cara." Cenas: 1) qua 16/12, até 42 h por semana e 2 folgas; 2) salário de R$ 3.000, 10 horas extras: de R$ 204,55 para R$ 214,29; 3) refaça a escala e o divisor da folha (220 para 210). Fecho: "Manda DIAGNÓSTICO no direct." Pedir o áudio na terça.
+- Antes de publicar 5x2, confira a notícia do dia: o STF pode julgar antes de 16/12. Se mudar, o Reels vira a conta da 2ª parcela do 13º. Não recomendar o dia de 8h24 (liminar provisória).
 - Evitar: superlativos, promessas, preços e comparação com outros escritórios (NBC PG 01).
 <!-- DIRETRIZES-FIM -->
 
