@@ -111,7 +111,7 @@
    "blocos": [
     {
      "caixa": "Começar no dia errado",
-     "texto": "Férias não começam nos <b>2 dias antes de feriado ou da folga semanal</b>. Evite 23, 24, 30 e 31 de dezembro."
+     "texto": "Férias não começam nos <b>2 dias antes de feriado ou folga semanal</b>. Evite 23, 24, 30 e 31/12. Com as 2 folgas da escala 5x2, <b>quem folga na terça ou na quarta não pode começar na segunda</b>: escolha outro dia para ele."
     },
     {
      "caixa": "Esquecer quem é novo na empresa",
@@ -142,7 +142,7 @@
      ]
     },
     {
-     "nota": "Base: CLT, arts. 134, § 3º, 139, 140 e 145; Lei Complementar nº 123/2006, art. 51, V. Conteúdo informativo, não substitui a análise do seu caso."
+     "nota": "Base: CLT, arts. 134, § 3º, 139, 140 e 145; Lei Complementar nº 123/2006, art. 51, V; Portaria MTE nº 2.041/2026, art. 4º, § 5º. Conteúdo informativo, não substitui a análise do seu caso."
     }
    ]
   },
