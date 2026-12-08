@@ -1,0 +1,24 @@
+{
+  "nome": "escala_5x2_faltam6_reels",
+  "cenas": [
+    {"tipo": "capa", "fundo": "escuro", "tag": "Para quem tem funcionário",
+     "titulo": "A hora extra<br>da sua equipe <em>vai ficar mais cara.</em>",
+     "caixa": {"rotulo": "Faltam", "contar": 6, "sufixo": " dias", "nota": "até quarta, 16/12/2026"},
+     "fala": "Faltam seis dias: a hora extra da sua equipe vai ficar mais cara."},
+    {"tipo": "tabela", "fundo": "claro", "tag": "Quarta, 16 de dezembro", "titulo": "Começa a<br><em>escala 5x2.</em>",
+     "linhas": [["Jornada por semana", "Até 42 horas"], ["Folgas por semana", "2"], ["Salário do mês", "Não pode cair"]],
+     "fala": "Na quarta, dia dezesseis, começa a escala cinco por dois: até quarenta e duas horas por semana e duas folgas."},
+    {"tipo": "valor", "fundo": "escuro", "tag": "Salário de R$ 3.000", "titulo": "10 horas extras<br><em>no mês.</em>",
+     "rotulo": "Quanto a empresa paga", "de": 204.55, "para": 214.29, "formato": "moeda", "selo": "+4,8%", "dourado": true,
+     "nota": "Hora extra de 50%, por funcionário, sem encargos.",
+     "fala": "Com salário de três mil, dez horas extras passam de duzentos e quatro para duzentos e quatorze reais."},
+    {"tipo": "lista", "fundo": "claro", "tag": "Até terça, 15/12", "titulo": "Deixe tudo pronto<br><em>antes de quarta.</em>",
+     "itens": ["Feche a escala com as 2 folgas", "Troque o divisor da folha: de 220 para 210", "Confira a convenção do sindicato"],
+     "fala": "Até terça, feche a nova escala e troque o divisor da folha: de duzentos e vinte para duzentos e dez."},
+    {"tipo": "cta", "titulo": "Quer ajuda para<br><em>ajustar a sua empresa?</em>",
+     "texto": "A Corrêa Sales monta a escala e confere a folha de dezembro.",
+     "botao": "MANDA DIAGNÓSTICO NO DIRECT",
+     "base": "Base: EC 141/2026, Decreto 13.173/2026 e Portaria MTE 2.041/2026. Conteúdo informativo, não substitui a análise do seu caso.",
+     "fala": "Manda DIAGNÓSTICO no direct da Corrêa Sales."}
+  ]
+}

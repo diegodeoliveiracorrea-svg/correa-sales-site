@@ -1,10 +1,11 @@
 {
-  "semana": "2026-12-01",
-  "nome": "simples_caixa_reels",
-  "titulo": "Simples no regime de caixa: o que falta receber em 31/12 entra no DAS de dezembro",
-  "status": "sem_audio",
-  "link_audio": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=J17q1aEpnYJnvKPwQvLx&mode=switchWorkspace&oobCode=e765b0d467f44522aae8e70c9ae1fa96",
-  "publicar_em": "2026-12-03T18:30:00-03:00",
+  "semana": "2026-12-08",
+  "nome": "escala_5x2_faltam6_reels",
+  "titulo": "Faltam 6 dias: a hora extra da sua equipe vai ficar mais cara",
+  "status": "aguardando_audio",
+  "link_audio": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=zwGAvM0Yu6RinfTWRCJy&mode=switchWorkspace&oobCode=e765b0d467f44522aae8e70c9ae1fa96",
+  "publicar_em": "2026-12-10T18:30:00-03:00",
   "grupo": null,
-  "token": null
+  "token": null,
+  "observacao": "A voz e a capa dizem 'faltam 6 dias', o que só está certo na quinta, 10/12. Se o vídeo passar para sexta, 11/12, o texto fica errado (faltam 5). Antes de pôr na fila, conferir se o STF mudou a data de 16/12."
 }
