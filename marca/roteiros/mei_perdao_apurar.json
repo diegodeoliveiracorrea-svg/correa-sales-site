@@ -1,0 +1,23 @@
+{"nome":"mei_perdao_apurar","paleta":"padrao","rodape_final":"Salve e envie para quem tem MEI atrasado",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"MEI com DAS atrasado","titulo":"Seu MEI pode ficar fora do perdão. <em>Acerte a declaração até 31 de dezembro.</em>","texto":"O perdão é automático, mas o Sebrae alerta: mês que não foi apurado ainda não conta como dívida a cancelar."},
+{"tipo":"conteudo","fundo":"claro","tag":"O alerta do Sebrae","titulo":"Duas pendências <em>para resolver neste ano.</em>","blocos":[
+ {"caixa":"1. Declaração anual atrasada","texto":"Sem a declaração de um ano, o sistema <b>bloqueia a apuração</b> dos DAS daquele período."},
+ {"caixa":"2. Mês “não apurado”","texto":"Se o mês não foi apurado, para o sistema <b>a dívida ainda não existe</b> e não há o que cancelar."},
+ {"nota":"A Receita confirma que a declaração é obrigatória, inclusive a de anos anteriores. O cuidado de apurar até 31/12 é orientação do Sebrae."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Passo a passo","titulo":"Faça <em>nesta ordem.</em>","blocos":[
+ {"caixa":"1. Portal do Empreendedor","texto":"Entregue a declaração anual (DASN-Simei) de cada ano que falta."},
+ {"caixa":"2. PGMEI, o site que gera o DAS","texto":"Marque os meses vencidos <b>até 13/10/2026</b> que estão como não apurados."},
+ {"caixa_dourada":"3. Clique em “Apurar/Gerar DAS”","texto":"A situação do mês deve mudar para <b>“Apurado = Sim”</b>."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"A conta em reais","titulo":"Exemplo: 8 DAS atrasados <em>de quem presta serviço.</em>","blocos":[
+ {"tabela":[["INSS, de janeiro a agosto de 2026","8 x R$ 81,05"],["Entra no perdão","R$ 648,40"],["ISS, que continua devido","8 x R$ 5,00 = R$ 40,00"]]},
+ {"caixa":"Declaração atrasada tem multa","texto":"A multa mínima é de <b>R$ 50 por declaração</b>. O perdão é só do INSS do DAS."},
+ {"nota":"Valores sem juros e multa do DAS. No comércio e na indústria, o ICMS é de R$ 1,00 por mês e também continua devido."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Antes de clicar","titulo":"Apurar <em>registra a dívida.</em>","blocos":[
+ {"caixa":"O perdão pode ser cancelado","texto":"Quem continua MEI precisa pagar em dia os <b>DAS de janeiro a junho de 2027</b>. Se atrasar, a dívida volta."},
+ {"caixa":"Atraso de mais de 5 anos","texto":"Dívida muito antiga pode já não ser cobrável. <b>Fale com o contador antes</b> de apurar esses meses."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Checklist para salvar","titulo":"Três datas <em>de dezembro.</em>","blocos":[
+ {"tabela":[["Sexta, 18/12","Entregue as declarações atrasadas"],["Segunda, 21/12","Pague o DAS de novembro"],["Quinta, 31/12","Meses atrasados apurados no PGMEI"]]},
+ {"nota":"A data de 18/12 é sugestão nossa, para sobrar tempo. Base: Lei Complementar nº 238/2026, art. 5º; Portaria Conjunta RFB/PGFN nº 740/2026; LC 123/2006, art. 38; Receita Federal (16/11/2026) e Sebrae (26/11/2026). Conteúdo informativo, não substitui a análise do seu caso."}]},
+{"tipo":"cta","titulo":"Não sabe o que está <em>atrasado no seu MEI?</em>","texto":"A Corrêa Sales confere as declarações, os meses em aberto e o que entra no perdão.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}
