@@ -2,10 +2,10 @@
   "semana": "2026-12-08",
   "nome": "escala_5x2_faltam6_reels",
   "titulo": "Faltam 6 dias: a hora extra da sua equipe vai ficar mais cara",
-  "status": "na_fila",
+  "status": "aguardando_audio",
   "link_audio": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=zwGAvM0Yu6RinfTWRCJy&mode=switchWorkspace&oobCode=e765b0d467f44522aae8e70c9ae1fa96",
   "publicar_em": "2026-12-10T18:30:00-03:00",
-  "grupo": "c2c3b34b-d861-4d28-9ffd-3ef5f72635ed",
-  "token": "c150078f60a22a16ec0cb629970813a4279f4186aa86be00",
-  "observacao": "Áudio enviado no chat em 09/12 (voz Adam - Dominant, Firm, não a Paulo Rovéglia). Na fila para qui 10/12 18h30."
+  "grupo": null,
+  "token": null,
+  "observacao": "09/12: o áudio enviado no chat era da licença-paternidade (voz Adam). Post cancelado na fila. Falta o MP3 certo (escala, voz Paulo Rovéglia) para remontar."
 }
