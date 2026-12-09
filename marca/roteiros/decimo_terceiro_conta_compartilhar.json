@@ -1,0 +1,12 @@
+{
+ "nome": "decimo_terceiro_conta_compartilhar",
+ "paleta": "padrao",
+ "tag": "13º salário",
+ "titulo": "2ª parcela do 13º: <em>pague até sexta, 18/12.</em>",
+ "itens": [
+  "Salário de R$ 3.000: a 2ª parcela é <b>R$ 1.251,40</b>",
+  "13º de até R$ 5 mil: <b>sem Imposto de Renda</b>",
+  "A guia do INSS também vence na <b>sexta, 18/12</b>"
+ ],
+ "rodape": "Salve e envie para quem tem funcionário"
+}

@@ -1,0 +1,40 @@
+{
+ "nome": "decimo_terceiro_conta",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem funcionário",
+ "cards": [
+  {"tipo": "capa", "fundo": "escuro", "tag": "Quem tem funcionário",
+   "titulo": "A 2ª parcela do 13º sai até sexta, 18 de dezembro. <em>Faça a conta antes.</em>",
+   "texto": "É nela que entram os descontos. Veja quanto vai para o funcionário e quanto sua empresa separa no caixa."},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "O prazo", "titulo": "Duas parcelas, <em>um desconto só.</em>",
+   "blocos": [
+    {"tabela": [["1ª parcela, até 30/11", "Metade, sem descontos"], ["2ª parcela, até sexta, 18/12", "O resto, com descontos"]]},
+    {"caixa": "Por que sexta", "texto": "O prazo legal é dia 20, que este ano cai num <b>domingo</b>. Pague antes."},
+    {"nota": "Na 2ª parcela, o INSS e o Imposto de Renda são calculados sobre o 13º inteiro."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "A conta em reais", "titulo": "Salário de R$ 3.000: <em>quanto pagar agora.</em>",
+   "blocos": [
+    {"tabela": [["13º bruto", "R$ 3.000,00"], ["(−) 1ª parcela já paga", "R$ 1.500,00"], ["(−) INSS do funcionário", "R$ 248,60"], ["(−) Imposto de Renda", "R$ 0,00"], ["2ª parcela a pagar", "R$ 1.251,40"]]},
+    {"nota": "INSS por faixas: 7,5% até R$ 1.621,00, 9% até R$ 2.902,84 e 12% no que passar disso."}]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Novidade de 2026", "titulo": "Por que o Imposto de Renda <em>ficou zerado.</em>",
+   "blocos": [
+    {"caixa_dourada": "13º bruto de até R$ 5 mil", "texto": "Desde janeiro, <b>não tem Imposto de Renda</b>. A redução da nova lei também vale para o 13º."},
+    {"caixa": "De R$ 5 mil a R$ 7.350", "texto": "O imposto <b>diminui</b>, mas não zera. Acima disso, vale a tabela normal."},
+    {"nota": "O que conta é o valor bruto do 13º, não o salário do mês."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "Separe no caixa", "titulo": "Exemplo: <em>3 funcionários de R$ 3.000.</em>",
+   "blocos": [
+    {"tabela": [["2ª parcela dos 3", "R$ 3.754,20"], ["INSS retido, guia até 18/12", "R$ 745,80"], ["Total até sexta, 18/12", "R$ 4.500,00"]]},
+    {"caixa": "Em janeiro", "texto": "FGTS de 8% sobre a 2ª parcela: <b>R$ 360,00</b>, na guia que vence na quarta, 20/01/2027."},
+    {"nota": "No Lucro Presumido a empresa também paga o INSS dela sobre o 13º. No Simples (fora o Anexo IV), essa parte já está no DAS."}]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Cuidado", "titulo": "Dois casos <em>que mudam a conta.</em>",
+   "blocos": [
+    {"caixa": "Hora extra e comissão", "texto": "Entram no 13º <b>pela média</b>. A 2ª parcela pode ser maior que a metade."},
+    {"caixa": "Quem entrou em 2026", "texto": "Recebe <b>1/12 por mês trabalhado</b>. Mês com 15 dias ou mais conta inteiro."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "Checklist para salvar", "titulo": "Três datas <em>do 13º.</em>",
+   "blocos": [
+    {"tabela": [["Sexta, 18/12", "2ª parcela e guia do INSS"], ["Segunda, 21/12", "DAS do Simples"], ["Quarta, 20/01/2027", "FGTS da 2ª parcela"]]},
+    {"nota": "Base: Lei nº 4.090/1962; Lei nº 4.749/1965; Lei nº 15.270/2025; Portaria Interministerial MPS/MF nº 13/2026; Lei nº 8.036/1990, art. 15. Valores sem médias de variáveis. Conteúdo informativo, não substitui a análise do seu caso."}]},
+  {"tipo": "cta", "titulo": "Quer a conta do 13º <em>da sua equipe?</em>",
+   "texto": "A Corrêa Sales calcula a 2ª parcela, os descontos e as guias de cada funcionário.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"}
+ ]
+}
