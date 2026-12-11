@@ -1,0 +1,177 @@
+{
+ "nome": "salario_minimo_2027",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem funcionário",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Quem tem funcionário",
+   "titulo": "Salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027. <em>Ajuste a sua folha.</em>",
+   "texto": "São R$ 122 a mais por mês para cada funcionário que ganha o piso. Veja quanto sua empresa separa no caixa."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "De onde vem o valor",
+   "titulo": "Inflação mais ganho real: <em>a regra da lei.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Salário mínimo de 2026",
+       "R$ 1.621"
+      ],
+      [
+       "INPC de 12 meses até novembro (IBGE)",
+       "4,89%"
+      ],
+      [
+       "Ganho real (limite da lei)",
+       "2,5%"
+      ],
+      [
+       "Salário mínimo de 2027",
+       "R$ 1.743"
+      ]
+     ]
+    },
+    {
+     "caixa": "Falta o decreto",
+     "texto": "O governo confirmou o valor em 11/12. O decreto deve sair no Diário Oficial <b>até o fim de dezembro</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "A conta em reais",
+   "titulo": "Um funcionário no piso: <em>quanto muda por mês.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Salário: de R$ 1.621 para R$ 1.743",
+       "+ R$ 122,00"
+      ],
+      [
+       "FGTS (8%)",
+       "+ R$ 9,76"
+      ],
+      [
+       "Custo a mais por mês",
+       "+ R$ 131,76"
+      ]
+     ]
+    },
+    {
+     "nota": "No Lucro Presumido, some o INSS da empresa: 20% dá mais R$ 24,40, além de RAT e terceiros. No Simples (fora o Anexo IV), essa parte já está no DAS."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Separe no caixa",
+   "titulo": "Exemplo: <em>3 funcionários no piso.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Por mês (salários e FGTS)",
+       "+ R$ 395,28"
+      ],
+      [
+       "No ano, com 13º e 1/3 de férias",
+       "+ R$ 5.270,40"
+      ]
+     ]
+    },
+    {
+     "caixa_dourada": "Quando sai do caixa",
+     "texto": "O salário de janeiro, já com o novo valor, é pago até o 5º dia útil: <b>sexta, 5 de fevereiro</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Cuidado",
+   "titulo": "Três pontos <em>que mudam a conta.</em>",
+   "blocos": [
+    {
+     "caixa": "Piso da categoria e piso do RJ",
+     "texto": "Se a convenção coletiva ou o piso estadual for maior, <b>vale o maior</b>."
+    },
+    {
+     "caixa": "Quem ganha acima do mínimo",
+     "texto": "Não sobe junto: segue o reajuste da <b>data-base da categoria</b>."
+    },
+    {
+     "caixa": "Pró-labore de 1 salário mínimo",
+     "texto": "O INSS de 11% do sócio passa a <b>R$ 191,73</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Para o MEI",
+   "titulo": "O DAS do MEI <em>também sobe.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "INSS no DAS de 2026",
+       "R$ 81,05"
+      ],
+      [
+       "INSS no DAS de 2027",
+       "R$ 87,15"
+      ]
+     ]
+    },
+    {
+     "caixa": "A partir de quando",
+     "texto": "Do DAS de janeiro, que vence em fevereiro. É <b>5% do salário mínimo</b>."
+    },
+    {
+     "nota": "Somam-se R$ 1 de ICMS (comércio e indústria) e R$ 5 de ISS (serviços), conforme a atividade."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Checklist para salvar",
+   "titulo": "Três datas <em>do novo mínimo.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Sexta, 1º/01/2027",
+       "Novo salário passa a valer"
+      ],
+      [
+       "Sexta, 5/02/2027",
+       "Salário de janeiro reajustado"
+      ],
+      [
+       "Segunda, 22/02/2027",
+       "DAS do MEI com o novo valor"
+      ]
+     ]
+    },
+    {
+     "nota": "Base: Lei nº 14.663/2023; Lei nº 15.077/2024; INPC de novembro/2026 (IBGE, 11/12/2026); LC nº 123/2006, art. 18-A. Valor sujeito ao decreto. Conteúdo informativo, não substitui a análise do seu caso."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quer a conta da folha <em>de 2027 da sua empresa?</em>",
+   "texto": "A Corrêa Sales refaz salários, encargos e pró-labore com o novo mínimo.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}
