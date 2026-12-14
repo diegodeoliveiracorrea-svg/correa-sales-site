@@ -33,3 +33,12 @@
 - Pedidos: ok na prévia; mensagem aos 10 clientes e retorno ao contato de 26/11; áudio do Reels até qua 09/12, 16h.
 - Aula: gravar um story de 15 segundos no celular (ICMS do RJ).
 - Conferir em 14/12: alcance com 5 hashtags, carrossel das 18h30 (> 8,5?), Reels com áudio, STF e 5x2, avaliações, prévia publicada, decisão sobre o repositório.
+
+## 14/12/2026
+- Gargalo: alcance (55 contas na semana, meta 1.500; 12,2 por post, meta 120; 0 salvamento em 10 posts) e contato → conversa registrada (3 cliques no WhatsApp de 09/12 sem registro; 0 diagnóstico em dezembro). 87 seguidores; 1 avaliação.
+- Semana anterior: 5 hashtags sem efeito claro (média 15 contas nos 4 posts com 5, contra 11,75 antes); carrossel das 18h30 empatou com o almoço (12 contra 12,3); Reels não saiu pela 2ª semana (áudio); avaliações não chegaram; prévia de SEO segue sem ok (1 commit à frente, 16 atrás da main).
+- Mercado: core update de dezembro pré-anunciado e não iniciado até 11/12 (SER) → acompanhar; spam update 08 a 09/12 → ignorar; dados de IA do Search Console no Analytics → testar depois de verificar o Search Console; mensagens no Maps e no Perfil (SER 02/12, sem data conferida) → ignorar até o Perfil estar completo; Canais do WhatsApp com métricas (beta) → ignorar; ChatGPT Business Hub (relato) → acompanhar, sem criar conta; áudio em alta pode não ser liberado para conta comercial → adotar; Instagram e CFC sem novidade oficial.
+- Diretrizes: público + prazo na 1ª linha (a regra só afirmação caiu), MEI só em story, 5x2 só depois do STF, Reels "Sexta, 18/12: 4 pagamentos" na qua 16/12 com plano B só texto, teste da capa com o público no topo.
+- Pedidos: registrar e responder os 3 cliques de 09/12 (ter 15/12); mensagem de fim de ano com link de avaliação aos 10 clientes (ter 15/12); áudio do Reels até qua 16/12, 12h, ou ok no plano B.
+- Aula: etiquetas do WhatsApp Business para não perder contato.
+- Conferir em 21/12: Reels publicado (com ou sem áudio), alcance da capa com público (> 12,2?), 1º salvamento, cliques de 09/12 registrados, avaliações, resultado do STF refletido nos posts, início do core update.
