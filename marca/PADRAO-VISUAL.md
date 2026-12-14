@@ -3,19 +3,18 @@
 Este é o padrão oficial dos posts. Qualquer pessoa ou agente que for criar arte segue este arquivo.
 
 <!-- DIRETRIZES-INICIO -->
-## 0. Diretrizes de conteúdo da semana (Líder de marketing, 07/12/2026)
+## 0. Diretrizes de conteúdo da semana (Líder de marketing, 14/12/2026)
 
-Valem para posts, cards de compartilhar e Reels de 07 a 13/12. Atualizadas toda segunda pela rotina "Líder de marketing".
-- Públicos: quem tem funcionário (escala 5x2 na qua 16/12; 2ª parcela do 13º até sex 18/12), comércio com ICMS atrasado no RJ (pedido até qua 23/12) e quem pensa em trocar de contador em janeiro.
-- Gancho: AFIRMAÇÃO com prazo em dias ou valor em reais, sem abrir com pergunta. Dado de 30/11 a 03/12: "Faltam 16 dias" fez 122 contas (Reels) e a Agenda, 15; os 4 que abriram com pergunta fizeram de 3 a 13.
-- Hashtags: NO MÁXIMO 5, só #saojoaodemeriti #duquedecaxias #belfordroxo #baixadafluminense #riodejaneiro (limite de 5 por post noticiado desde dez/2025; usávamos 10 ou 11). O tema vai escrito na 1ª linha da legenda.
-- Legenda até 600 caracteres: não aumentou o alcance (13 e 3 contas), mas fica pela clareza. Último card = checklist para salvar, 3 itens com data e dia da semana.
-- Pilares: Faz a conta (13º) e Quem cuida da sua empresa (documentos para trocar de contador em janeiro). Prazo que vale dinheiro já tem 2 posts (07 e 08/12): não repetir.
-- Ritmo: seg, ter, qua, qui e sex; não deixar 3 dias sem post. Carrossel às 12h; Reels às 18h30; story do post às 13h.
-- Teste da semana: 1 carrossel às 18h30 (sex 11/12, conta do 13º) contra a média de 8,5 contas dos 4 das 12h. Medir alcance, envios e salvamentos 48 h depois.
-- Reels (qui 10/12, 18h30, 20 a 30 s, legenda na tela). Gancho de 3 s: "Faltam 6 dias: a hora extra da sua equipe vai ficar mais cara." Cenas: 1) qua 16/12, até 42 h por semana e 2 folgas; 2) salário de R$ 3.000, 10 horas extras: de R$ 204,55 para R$ 214,29; 3) refaça a escala e o divisor da folha (220 para 210). Fecho: "Manda DIAGNÓSTICO no direct." Pedir o áudio na terça.
-- Antes de publicar 5x2, confira a notícia do dia: o STF pode julgar antes de 16/12. Se mudar, o Reels vira a conta da 2ª parcela do 13º. Não recomendar o dia de 8h24 (liminar provisória).
-- Evitar: superlativos, promessas, preços e comparação com outros escritórios (NBC PG 01).
+Valem para posts, cards de compartilhar e Reels de 14 a 20/12. Atualizadas toda segunda pela rotina "Líder de marketing".
+- Públicos e temas, nesta ordem: quem tem funcionário (5x2 começa qua 16/12; 13º, INSS, IRRF e FGTS até sex 18/12), empresa que entra no Simples em janeiro (PGDAS-D até sex 18/12) e quem pensa em trocar de contador em janeiro. Não deixar ter 15 a sex 18/12 sem post.
+- Dado de 4 semanas: os posts que passaram de 20 contas nomeiam o público e um prazo desta semana (PGDAS-D 23, férias 22, abrir CNPJ 25, troca de contador 23). Posts só de MEI ficaram em 3 a 10 contas: MEI vai para story, não para o feed, esta semana.
+- Gancho: público + prazo na 1ª linha ("Tem funcionário? Sexta, 18/12, vencem 4 pagamentos."). A regra "só afirmação" não se confirmou (PGDAS-D abriu com pergunta e foi o melhor): pergunta ou afirmação, desde que tenha público e data.
+- Hashtags: só as 5 de cidade. Legenda até 600 caracteres. Último card = checklist para salvar (3 itens com data e dia da semana): 0 salvamento em 10 posts, então o card de salvar precisa ser útil sozinho, como lista de conferência.
+- 5x2: só publicar depois do resultado do STF (julgamento virtual até ter 15/12, 23h59). Se não houver resultado, dizer "regra em vigor hoje" e não recomendar o dia de 8h24.
+- Horário: carrossel às 12h; Reels às 18h30. Ritmo: seg a sex.
+- Reels da semana (qua 16/12, 18h30, 20 a 25 s, legenda na tela). Gancho de 3 s: "Sexta, 18/12: 4 pagamentos da sua folha vencem no mesmo dia." Cenas: 1) 2ª parcela do 13º e INSS do 13º; 2) INSS e IRRF da folha e FGTS de novembro (o dia 20 é domingo, por isso antecipa); 3) checklist na tela e "Manda DIAGNÓSTICO no direct". Plano B: se o áudio não estiver pronto até qua 16/12, 12h, publicar a versão só com texto na tela, sem narração (não usar música em alta: pode não ser liberada para conta comercial).
+- Teste da semana: capa com o público escrito no topo ("PARA QUEM TEM FUNCIONÁRIO") em todos os carrosséis. Medir alcance, envios e salvamentos 48 h depois, contra a média de 12,2 contas de 07 a 11/12.
+- Evitar: superlativos, promessas, preços e comparação com outros escritórios (NBC PG 01); nome de cliente ou contato (repositório público).
 <!-- DIRETRIZES-FIM -->
 
 ## 1. Logo (regra que não muda)
