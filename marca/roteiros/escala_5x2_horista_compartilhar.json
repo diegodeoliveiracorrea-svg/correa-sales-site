@@ -1,0 +1,12 @@
+{
+ "nome": "escala_5x2_horista_compartilhar",
+ "paleta": "padrao",
+ "tag": "Escala 5x2 · quarta, 16/12",
+ "titulo": "Paga por hora, dia ou peça? <em>O valor sobe.</em>",
+ "itens": [
+  "O total do mês <b>não pode cair</b> com a semana de 42 horas",
+  "Horista de R$ 10 por hora: <b>vai a R$ 10,48</b> para manter o mês",
+  "Hora extra com <b>divisor 210</b> a partir de quarta, 16/12"
+ ],
+ "rodape": "Salve e envie para quem tem funcionário"
+}

@@ -1,0 +1,43 @@
+{
+ "nome": "escala_5x2_horista",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem funcionário",
+ "cards": [
+  {"tipo": "capa", "fundo": "escuro", "tag": "Para quem tem funcionário",
+   "titulo": "Paga por hora, por dia ou por peça? <em>O valor sobe nesta quarta, 16 de dezembro.</em>",
+   "texto": "Nova portaria do Ministério do Trabalho: com a semana menor, o que o funcionário recebe no mês não pode cair."},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Regra em vigor hoje",
+   "titulo": "O que diz <em>a nova portaria.</em>",
+   "blocos": [
+    {"caixa": "Portaria MTE nº 2.184, de 10/12/2026", "texto": "Quem ganha por <b>hora, dia, tarefa ou peça</b> tem o valor da unidade ajustado para <b>manter a remuneração do mês</b>."},
+    {"caixa_dourada": "A partir de quarta, 16/12", "texto": "Semana de até <b>42 horas</b>, <b>2 folgas</b> e limite de <b>8 horas por dia</b>."}
+   ]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "A conta em reais",
+   "titulo": "Horista: <em>a hora precisa subir.</em>",
+   "blocos": [
+    {"tabela": [["Hoje: R$ 10 por hora × 220 h", "R$ 2.200"], ["Mesma hora × 210 h", "R$ 2.100"], ["Hora para manter o mês", "R$ 10,48"]]},
+    {"nota": "Exemplo simples. O Ministério usa como base a média recebida nos 12 meses antes de 16/12/2026."}
+   ]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Diária, tarefa e peça",
+   "titulo": "Menos horas, <em>mesmo total no mês.</em>",
+   "blocos": [
+    {"caixa": "Paga por dia", "texto": "Com 2 folgas, o funcionário trabalha menos dias. A <b>diária sobe</b> para o total do mês não cair."},
+    {"caixa": "Paga por tarefa ou peça", "texto": "Se a produção do mês cair com a jornada menor, o <b>preço da unidade sobe</b> até o total ficar igual."}
+   ]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "Folgas e hora extra",
+   "titulo": "Dois pontos <em>que mudam a folha.</em>",
+   "blocos": [
+    {"caixa": "Folga fora da semana", "texto": "Só com <b>convenção ou acordo coletivo</b>, quando a atividade não permitir, por até 180 dias."},
+    {"caixa_dourada": "Hora extra", "texto": "Divisor <b>210</b> na fase de 42 horas (antes, 220)."}
+   ]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Checklist para salvar",
+   "titulo": "Três passos <em>desta semana.</em>",
+   "blocos": [
+    {"tabela": [["Terça, 15/12", "Liste quem ganha por hora, dia ou peça"], ["Quarta, 16/12", "Aplique o novo valor da unidade"], ["Quarta, 16/12", "Hora extra com divisor 210"]]},
+    {"nota": "Base: EC nº 141/2026; Decreto nº 13.173/2026; Portarias MTE nº 2.041, 2.141 e 2.184/2026. Conteúdo informativo, não substitui a análise do seu caso."}
+   ]},
+  {"tipo": "cta", "titulo": "Quer o novo valor <em>da sua equipe?</em>",
+   "texto": "A Corrêa Sales refaz a conta de horistas, diaristas e produção e confere a folha de dezembro.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"}
+ ]
+}
