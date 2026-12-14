@@ -224,11 +224,11 @@
 // A CADA EDIÇÃO: atualize só este bloco (número, título, endereço e data da última atualização).
 (function () {
   const BOLETIM = {
-    edicao: 4,
-    titulo: 'O que mudou para a sua empresa na semana de 07 a 11/12',
+    edicao: 5,
+    titulo: 'O que mudou para a sua empresa na semana de 14 a 18/12',
     curto: 'O que mudou para a sua empresa esta semana',
-    url: 'boletim-semanal-07-a-11-dezembro-2026.html',
-    atualizado: '07/12/2026'
+    url: 'boletim-semanal-14-a-18-dezembro-2026.html',
+    atualizado: '14/12/2026'
   };
   try {
     const path = location.pathname;
