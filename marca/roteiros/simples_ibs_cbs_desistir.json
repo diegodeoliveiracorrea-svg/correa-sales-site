@@ -1,0 +1,122 @@
+{
+ "nome": "simples_ibs_cbs_desistir",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem empresa no Simples",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Para quem tem empresa no Simples",
+   "titulo": "Os impostos novos fora da guia em 2027? <em>Dá para desistir até domingo, 20 de dezembro.</em>",
+   "texto": "Mais de 1 milhão de pedidos de empresas do Simples para pagar o IBS e a CBS por fora do DAS. Confira se a sua fez essa opção."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O que foi escolhido",
+   "titulo": "Uma escolha feita <em>em setembro e outubro.</em>",
+   "blocos": [
+    {
+     "caixa": "De 1º/09 a 30/10/2026",
+     "texto": "A empresa do Simples pôde optar por pagar o <b>IBS e a CBS fora do DAS</b>, no chamado regime regular."
+    },
+    {
+     "caixa_dourada": "Se a opção foi feita",
+     "texto": "Ela vale de <b>janeiro a junho de 2027</b>, a partir de 1º de janeiro."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Prazo para desistir",
+   "titulo": "Até domingo, <em>20 de dezembro.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Desistência aberta",
+       "3/11 a 20/12/2026"
+      ],
+      [
+       "Último dia",
+       "Domingo, 20/12"
+      ],
+      [
+       "Resolva até",
+       "Sexta, 18/12"
+      ]
+     ]
+    },
+    {
+     "nota": "Depois de cancelar, não dá para optar de novo para o mesmo semestre. Nova janela de opção: março de 2027, para o 2º semestre."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Por dentro ou por fora",
+   "titulo": "Quem vende para quem <em>muda a resposta.</em>",
+   "blocos": [
+    {
+     "caixa": "Vende para outras empresas",
+     "texto": "Pagar por fora pode ajudar: o <b>cliente empresa aproveita o crédito integral</b> do imposto da sua nota."
+    },
+    {
+     "caixa": "Vende para o consumidor final",
+     "texto": "Em geral o crédito não faz diferença para o cliente, e pagar por fora traz <b>mais controles e mais obrigações</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Como desistir",
+   "titulo": "Pelo Portal <em>do Simples Nacional.</em>",
+   "blocos": [
+    {
+     "caixa": "Caminho",
+     "texto": "Conta gov.br prata ou ouro ou certificado digital → <b>Opção pelo regime regular de IBS e CBS</b> → card Regime Regular IBS/CBS → <b>Cancelar Opção</b>."
+    },
+    {
+     "caixa_dourada": "Guarde o comprovante",
+     "texto": "Não sai do Simples: o IBS e a CBS voltam para <b>dentro do DAS</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "Três passos <em>desta semana.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Quinta, 17/12",
+       "Pergunte ao contador se a empresa optou"
+      ],
+      [
+       "Sexta, 18/12",
+       "Decida: vende mais para empresa ou para consumidor?"
+      ],
+      [
+       "Até domingo, 20/12",
+       "Cancele no Portal, se for o caso"
+      ]
+     ]
+    },
+    {
+     "nota": "Base: Resolução CGSN nº 194/2026 (DOU de 28/09/2026); Manual da opção pelo regime regular do IBS e da CBS no Simples Nacional (Receita Federal). Conteúdo informativo, não substitui a análise do seu caso."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Não sabe o que <em>foi escolhido?</em>",
+   "texto": "A Corrêa Sales confere a opção da sua empresa e mostra se vale ficar por dentro ou por fora em 2027.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}
