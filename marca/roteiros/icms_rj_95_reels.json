@@ -1,0 +1,24 @@
+{
+  "nome": "icms_rj_95_reels",
+  "cenas": [
+    {"tipo": "capa", "fundo": "escuro", "tag": "Para quem tem comércio no Rio",
+     "titulo": "Deve ICMS?<br>Dá para tirar <em>95% dos juros e da multa.</em>",
+     "caixa": {"rotulo": "Pedido até", "valor": "23/12", "nota": "quarta-feira, sem prorrogação"},
+     "fala": "Tem comércio no Rio e deve ICMS? Dá para cortar noventa e cinco por cento dos juros e da multa."},
+    {"tipo": "tabela", "fundo": "claro", "tag": "O que entra", "titulo": "ICMS atrasado<br><em>até abril de 2026.</em>",
+     "linhas": [["Em dívida ativa ou não", "Entra"], ["Auto de infração", "Entra"], ["ICMS do DAS (Simples)", "Não entra"]],
+     "fala": "Vale para ICMS atrasado até abril deste ano, inclusive auto de infração. O ICMS do DAS, do Simples, fica de fora."},
+    {"tipo": "valor", "fundo": "escuro", "tag": "A conta em reais", "titulo": "Dívida de R$ 16 mil<br><em>vira R$ 10,3 mil.</em>",
+     "rotulo": "Você paga à vista", "de": 16000, "para": 10300, "formato": "moeda", "selo": "−R$ 5.700", "dourado": true,
+     "nota": "R$ 10 mil de imposto + R$ 6 mil de juros e multa. O imposto não tem desconto.",
+     "fala": "Uma dívida de dezesseis mil reais cai para dez mil e trezentos."},
+    {"tipo": "lista", "fundo": "claro", "tag": "Atenção ao prazo", "titulo": "Só vale<br><em>pagando à vista.</em>",
+     "itens": ["Peça até quarta, 23/12", "Pague em parcela única até 30/12", "Pedido na Sefaz-RJ ou na PGE-RJ, conforme o débito"],
+     "fala": "Mas é à vista: peça até quarta, dia vinte e três, e pague até o dia trinta."},
+    {"tipo": "cta", "titulo": "Quer saber quanto<br><em>a sua empresa economiza?</em>",
+     "texto": "A Corrêa Sales levanta o ICMS em atraso e faz a conta antes do prazo.",
+     "botao": "MANDA DIAGNÓSTICO NO DIRECT",
+     "base": "Base: LC estadual 234/2026 e Decreto 50.569/2026 (RJ). Conteúdo informativo, não substitui a análise do seu caso.",
+     "fala": "Manda DIAGNÓSTICO no direct da Corrêa Sales."}
+  ]
+}
