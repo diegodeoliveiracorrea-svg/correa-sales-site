@@ -1,0 +1,70 @@
+{
+ "nome": "simples_credito_estoque",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem loja ou indústria no Simples",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Para quem tem estoque no Simples",
+   "titulo": "Vai pagar os impostos novos por fora em 2027? <em>Seu estoque de 31 de dezembro vira crédito.</em>",
+   "texto": "A Receita confirmou o crédito de 9,25% sobre o estoque. Só para quem mantiver a opção, e a desistência vai até domingo, 20 de dezembro."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O que a Receita confirmou",
+   "titulo": "Crédito de <em>9,25% do estoque.</em>",
+   "blocos": [
+    {"caixa": "Publicado em 16/12/2026", "texto": "A empresa do Simples que optou por <b>pagar a CBS fora do DAS</b> em 2027 tem direito ao crédito presumido sobre o estoque de abertura."},
+    {"caixa_dourada": "Quem desistir até domingo, 20/12", "texto": "Volta a pagar tudo dentro do DAS e <b>não usa esse crédito</b>. Leve o estoque para a conta antes de decidir."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "A conta em reais",
+   "titulo": "Exemplo com <em>R$ 100 mil de estoque.</em>",
+   "blocos": [
+    {"tabela": [["Estoque que entra na conta", "R$ 100.000"], ["Crédito (9,25%)", "R$ 9.250"], ["Por mês, em 12 parcelas", "R$ 770,83"]]},
+    {"nota": "O crédito abate só a CBS a pagar. Não vira dinheiro de volta e não paga outro imposto. Valores ilustrativos."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O que entra na conta",
+   "titulo": "Estoque comprado <em>de empresa, com nota.</em>",
+   "blocos": [
+    {"caixa": "Entra", "texto": "Mercadoria para revenda, matéria-prima e embalagem <b>novas, compradas de empresa no Brasil</b> ou importadas, com nota fiscal."},
+    {"caixa": "Não entra", "texto": "Máquinas e móveis, material de uso e consumo, imóveis, compras de pessoa física e itens com <b>alíquota zero ou isenção</b> de PIS e Cofins."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Os prazos",
+   "titulo": "Inventário na <em>quinta, 31 de dezembro.</em>",
+   "blocos": [
+    {"tabela": [["Desistir da opção", "Até dom., 20/12"], ["Contar o estoque", "Qui., 31/12"], ["Lançar o crédito", "Até qua., 30/06/2027"]]},
+    {"nota": "Registre no Livro de Inventário: quantidade, valor unitário, classificação fiscal e descrição de cada item. Guarde as notas por 5 anos."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "Três passos <em>até o fim do ano.</em>",
+   "blocos": [
+    {"tabela": [["Até sexta, 18/12", "Some o estoque e veja quanto vende para empresas"], ["Até domingo, 20/12", "Decida se mantém a opção"], ["Quinta, 31/12", "Conte o estoque e separe as notas"]]},
+    {"nota": "Base: LC 214/2025, art. 381; Decreto 12.955/2026, arts. 605 a 613; ADI RFB nº 10/2026 (DOU de 16/12/2026). Conteúdo informativo, não substitui a análise do seu caso."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Fica por fora <em>ou volta para o DAS?</em>",
+   "texto": "A Corrêa Sales faz a conta do seu estoque e das suas vendas e mostra o que pesa mais em 2027.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}
