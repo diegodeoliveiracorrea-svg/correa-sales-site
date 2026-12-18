@@ -1,0 +1,150 @@
+{
+ "nome": "agenda_janeiro_2027",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem empresa",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Agenda · Janeiro 2027",
+   "titulo": "Sua empresa fica no Rio? <em>O dia 20 de janeiro é feriado na cidade.</em>",
+   "texto": "É o dia em que vencem a folha e o DAS. Deixe tudo pago até terça, 19, e salve a agenda do mês."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Folha e eSocial",
+   "titulo": "Primeiras datas <em>do mês.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Sexta, 1º/01",
+       "Salário mínimo de R$ 1.743"
+      ],
+      [
+       "Quinta, 7/01",
+       "Salário de dezembro"
+      ],
+      [
+       "Sexta, 15/01",
+       "eSocial da folha de dezembro"
+      ]
+     ]
+    },
+    {
+     "nota": "O 5º dia útil é quinta, 7: a sexta, 1º, é feriado e o sábado, 2, conta como dia útil para o salário."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Quarta, 20/01",
+   "titulo": "O dia que <em>pesa no caixa.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "INSS e IRRF",
+       "Da folha de dezembro"
+      ],
+      [
+       "FGTS de dezembro",
+       "Com a 2ª parcela do 13º"
+      ],
+      [
+       "DAS",
+       "Simples Nacional e MEI"
+      ]
+     ]
+    },
+    {
+     "caixa_dourada": "Na cidade do Rio: até terça, 19/01",
+     "texto": "Dia 20 é São Sebastião, feriado municipal. <b>Não conte com prazo maior</b>: pague ou agende antes."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Fim do mês",
+   "titulo": "Lucro Presumido <em>e declaração da folha.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Segunda, 25/01",
+       "PIS e Cofins de dezembro"
+      ],
+      [
+       "Sexta, 29/01",
+       "IRPJ e CSLL do 4º trimestre"
+      ],
+      [
+       "Sexta, 29/01",
+       "DCTFWeb de dezembro"
+      ]
+     ]
+    },
+    {
+     "caixa": "E a CBS?",
+     "texto": "Começa em 1º de janeiro no lugar do PIS e da Cofins. O primeiro pagamento, de janeiro, vence na <b>sexta, 26/02</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "MEI",
+   "titulo": "Pedido de 4 <em>a 29 de janeiro.</em>",
+   "blocos": [
+    {
+     "caixa": "Quer virar MEI em 2027",
+     "texto": "Empresa já aberta faz a opção de <b>segunda, 4/01, a sexta, 29/01</b>, no Portal do Simples Nacional."
+    },
+    {
+     "caixa": "Passou do limite em 2026",
+     "texto": "Faturou de R$ 97.200,01 a R$ 110 mil e comunicou o excesso? Para voltar ao MEI, <b>peça no mesmo prazo</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "As datas <em>que não podem passar.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Quinta, 7/01",
+       "Salário"
+      ],
+      [
+       "Terça, 19/01",
+       "INSS, IRRF, FGTS e DAS pagos"
+      ],
+      [
+       "Segunda, 25/01",
+       "PIS e Cofins (Presumido)"
+      ],
+      [
+       "Sexta, 29/01",
+       "IRPJ, CSLL, DCTFWeb e MEI"
+      ]
+     ]
+    },
+    {
+     "nota": "Base: CLT, art. 459; Lei 8.036/1990; Lei 8.212/1991; Lei 11.196/2005; LC 123/2006; Res. CGSN 140/2018 e 198/2026; Ato Conjunto RFB/CGIBS 15/2026. Conteúdo informativo, não substitui a análise do seu caso."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quer começar 2027 <em>com as guias em dia?</em>",
+   "texto": "A Corrêa Sales organiza a folha, as guias e os prazos da sua empresa.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}

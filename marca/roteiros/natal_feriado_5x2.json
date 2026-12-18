@@ -1,0 +1,130 @@
+{
+ "nome": "natal_feriado_5x2",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem funcionário",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Para quem tem funcionário",
+   "titulo": "Sua escala de Natal está certa? <em>O feriado não conta como folga da semana.</em>",
+   "texto": "Com as 2 folgas semanais em vigor, a sexta-feira, 25 de dezembro, entra por fora. Feche a escala até quarta, 23 de dezembro."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "A regra",
+   "titulo": "2 folgas na semana <em>mais o feriado.</em>",
+   "blocos": [
+    {
+     "caixa": "Equipe folga sábado e domingo",
+     "texto": "O Natal cai na sexta, dia de trabalho: é <b>um descanso a mais</b>. Nessa semana, trabalha de segunda a quinta."
+    },
+    {
+     "caixa": "A folga já era na sexta",
+     "texto": "Folga e feriado no mesmo dia <b>não se somam</b>: não gera outra folga nem pagamento extra."
+    },
+    {
+     "caixa_dourada": "Cuidado",
+     "texto": "Trocar a folga só para ela cair no feriado pode ser questionado."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "A conta em reais",
+   "titulo": "Trabalhou no feriado? <em>Dobro ou outra folga.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Salário de R$ 2.100 ÷ 210 h",
+       "R$ 10 por hora"
+      ],
+      [
+       "8 horas no feriado",
+       "R$ 80"
+      ],
+      [
+       "Em dobro, além do salário do mês",
+       "R$ 160"
+      ]
+     ]
+    },
+    {
+     "nota": "Para não pagar o dobro, dê outra folga <b>na mesma semana</b>. A convenção coletiva pode trazer outro prazo ou valor maior. Exemplo simples."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Pode abrir no feriado?",
+   "titulo": "Depende <em>da sua atividade.</em>",
+   "blocos": [
+    {
+     "caixa": "Comércio em geral",
+     "texto": "Só com autorização em <b>convenção coletiva</b>."
+    },
+    {
+     "caixa": "Já autorizados por portaria",
+     "texto": "Padarias, farmácias, restaurantes, bares, postos e hotéis, entre outros."
+    },
+    {
+     "caixa_dourada": "Lojas da cidade do Rio",
+     "texto": "A convenção dos lojistas <b>não permite trabalho em 25/12 e 1º/01</b>, salvo em aeroportos, portos e estações, com adesão. Na Baixada ou em outro setor, veja a sua convenção."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "24 e 31 de dezembro",
+   "titulo": "Véspera <em>não é feriado nacional.</em>",
+   "blocos": [
+    {
+     "caixa": "Quintas, 24 e 31/12",
+     "texto": "São dias normais de trabalho, salvo regra da convenção. Nas lojas da cidade do Rio, o expediente termina <b>até as 18h</b>."
+    },
+    {
+     "caixa": "Escala 12x36",
+     "texto": "O feriado já está compensado no salário do mês (CLT, art. 59-A)."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "Três passos <em>antes do Natal.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Segunda, 21/12",
+       "Leia a convenção: pode abrir?"
+      ],
+      [
+       "Terça, 22/12",
+       "Monte a escala: 2 folgas + feriado"
+      ],
+      [
+       "Quarta, 23/12",
+       "Avise a equipe por escrito"
+      ]
+     ]
+    },
+    {
+     "nota": "Repita para 1º de janeiro, que também é sexta. Base: Lei 605/1949, arts. 8º e 9º; Portarias MTE 2.041/2026 (arts. 5º e 12) e 1.316/2026; Súmula 146 do TST; convenção SindilojasRio/SECRJ. Conteúdo informativo, não substitui a análise do seu caso."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quer conferir a escala <em>do fim do ano?</em>",
+   "texto": "A Corrêa Sales confere a escala, a convenção e a folha de dezembro da sua empresa.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}

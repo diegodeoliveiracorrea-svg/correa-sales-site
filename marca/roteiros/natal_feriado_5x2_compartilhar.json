@@ -1,0 +1,12 @@
+{
+ "nome": "natal_feriado_5x2_compartilhar",
+ "paleta": "padrao",
+ "tag": "Escala de Natal",
+ "titulo": "Tem funcionário? <em>Natal não conta como folga da semana.</em>",
+ "itens": [
+  "São <b>2 folgas mais o feriado</b> de sexta, 25/12",
+  "Trabalhou? <b>Paga em dobro</b> ou dá outra folga",
+  "Loja na cidade do Rio: <b>confira a convenção</b> antes de abrir"
+ ],
+ "rodape": "Salve e envie para quem tem funcionário"
+}
