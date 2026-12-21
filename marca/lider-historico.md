@@ -42,3 +42,14 @@
 - Pedidos: registrar e responder os 3 cliques de 09/12 (ter 15/12); mensagem de fim de ano com link de avaliação aos 10 clientes (ter 15/12); áudio do Reels até qua 16/12, 12h, ou ok no plano B.
 - Aula: etiquetas do WhatsApp Business para não perder contato.
 - Conferir em 21/12: Reels publicado (com ou sem áudio), alcance da capa com público (> 12,2?), 1º salvamento, cliques de 09/12 registrados, avaliações, resultado do STF refletido nos posts, início do core update.
+
+## 21/12/2026
+- Gargalo: alcance (60 contas na semana, meta 1.500; 15,5 por post, meta 120; 0 salvamento em 15 posts seguidos) e contato → resposta registrada (4 cliques do site de 09 e 16/12 sem registro; 0 diagnóstico em dezembro). 87 seguidores; 1 avaliação.
+- Semana anterior: Reels não saiu pela 3ª semana (o de 17/12 parou em "aguardando_audio"; plano B só texto também não saiu); capa com público sem ganho claro (15,5 contra 12,2, puxado pelo Simples 20/12, com 32); qua e qui renderam 5 vezes mais que seg e sex; cliques de 09/12 e mensagem aos clientes não feitos.
+- Mercado: core update do Google de dezembro de 02 a 18/12, confirmado → comparar só a partir de 28/12; spam update de 08 a 09/12 → ignorar; WhatsApp Canais com métricas e pedido de localização (beta, Green API 08/12) → ignorar; Instagram "Seu algoritmo" sem data em português → ignorar; Facebook, vídeo curto, IA e CFC sem novidade oficial.
+- Decisão principal: Reels só com texto na tela por padrão (narração só se o áudio estiver pronto); Reels "trocar de contador em janeiro" na qua 23/12, 18h30.
+- Diretrizes: trocar de contador, Lucro Presumido e CBS (conferir o STF), Agenda de janeiro; ter a qui, 12h; sem post de 24 a 26/12; 1º card com a resposta; MEI só em story.
+- Feito: texto para o post do Perfil da Empresa no Google (no e-mail).
+- Pedidos: ok nas pautas 2 e 3 (hoje, 18h); registrar e responder os 4 cliques (ter 22/12); mensagem de fim de ano com link de avaliação (qua 23/12).
+- Aula: link do WhatsApp na bio e post fixado.
+- Conferir em 28/12: Reels só texto publicado e com mais de 50 contas; Agenda de janeiro saiu de "rascunho" na fila; cliques registrados; avaliações; visitas do site depois do core update; 1º salvamento.
