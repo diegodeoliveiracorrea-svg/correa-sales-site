@@ -1,0 +1,44 @@
+{
+ "nome": "cbs_adiada_marco",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem empresa no Lucro Presumido",
+ "cards": [
+  {"tipo": "capa", "fundo": "escuro", "tag": "Lucro Presumido · 2027",
+   "titulo": "Sua empresa no Lucro Presumido: <em>o novo imposto ficou para 1º de março.</em>",
+   "texto": "A CBS não começa em janeiro. Em janeiro e fevereiro, você paga PIS e Cofins como hoje."},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "O que foi decidido",
+   "titulo": "Acordo aceito <em>pelo STF em 21/12.</em>",
+   "blocos": [
+    {"texto": "O ministro Dias Toffoli homologou o acordo entre o governo, o Comitê Gestor do IBS e as confederações empresariais."},
+    {"caixa_dourada": "CBS, IBS e Imposto Seletivo", "texto": "Começam na <b>segunda, 1º de março de 2027</b>."},
+    {"nota": "Adiamento único, sem nova prorrogação. A decisão já vale e ainda passa pelo plenário do STF."}
+   ]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "Janeiro e fevereiro",
+   "titulo": "Tudo segue <em>como em dezembro.</em>",
+   "blocos": [
+    {"tabela": [["PIS e Cofins", "Pagos normalmente"], ["ICMS e ISS", "Sem mudança"], ["IPI e IOF-Seguros", "Sem mudança"]]},
+    {"nota": "2027 será ano de orientação e adaptação, mas o imposto devido continua sendo cobrado."}
+   ]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "A conta",
+   "titulo": "O que sai do caixa <em>em janeiro.</em>",
+   "blocos": [
+    {"tabela": [["Serviços faturados", "R$ 50.000"], ["PIS (0,65%)", "R$ 325"], ["Cofins (3%)", "R$ 1.500"]]},
+    {"caixa_dourada": "Guarde R$ 1.825 por mês", "texto": "Em janeiro e em fevereiro. Vence no dia 25 do mês seguinte."}
+   ]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "Simples Nacional",
+   "titulo": "E quem está <em>no Simples?</em>",
+   "blocos": [
+    {"caixa": "Paga só o DAS", "texto": "<b>Nada muda em janeiro</b>: a guia segue igual."},
+    {"caixa": "Optou pelo IBS e CBS por fora", "texto": "As regras de transição ainda vão sair. <b>Não mude notas e preços</b> sem conferir antes."}
+   ]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Checklist para salvar",
+   "titulo": "3 datas <em>para o caixa.</em>",
+   "blocos": [
+    {"tabela": [["Quinta, 25/02", "PIS e Cofins de janeiro"], ["Segunda, 1º/03", "Começa a CBS"], ["Quinta, 25/03", "PIS e Cofins de fevereiro"]]},
+    {"nota": "Base: decisão do STF de 21/12/2026 nas ADIs 8.053 e 8.071; Lei 9.718/1998. Conteúdo informativo, não substitui a análise do seu caso."}
+   ]},
+  {"tipo": "cta", "titulo": "Quer o caixa de 2027 <em>organizado mês a mês?</em>",
+   "texto": "A Corrêa Sales confere os impostos e as datas da sua empresa.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"}
+ ]
+}
