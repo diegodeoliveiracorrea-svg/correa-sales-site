@@ -3,18 +3,18 @@
 Este é o padrão oficial dos posts. Qualquer pessoa ou agente que for criar arte segue este arquivo.
 
 <!-- DIRETRIZES-INICIO -->
-## 0. Diretrizes de conteúdo da semana (Líder de marketing, 14/12/2026)
+## 0. Diretrizes de conteúdo da semana (Líder de marketing, 21/12/2026)
 
-Valem para posts, cards de compartilhar e Reels de 14 a 20/12. Atualizadas toda segunda pela rotina "Líder de marketing".
-- Públicos e temas, nesta ordem: quem tem funcionário (5x2 começa qua 16/12; 13º, INSS, IRRF e FGTS até sex 18/12), empresa que entra no Simples em janeiro (PGDAS-D até sex 18/12) e quem pensa em trocar de contador em janeiro. Não deixar ter 15 a sex 18/12 sem post.
-- Dado de 4 semanas: os posts que passaram de 20 contas nomeiam o público e um prazo desta semana (PGDAS-D 23, férias 22, abrir CNPJ 25, troca de contador 23). Posts só de MEI ficaram em 3 a 10 contas: MEI vai para story, não para o feed, esta semana.
-- Gancho: público + prazo na 1ª linha ("Tem funcionário? Sexta, 18/12, vencem 4 pagamentos."). A regra "só afirmação" não se confirmou (PGDAS-D abriu com pergunta e foi o melhor): pergunta ou afirmação, desde que tenha público e data.
-- Hashtags: só as 5 de cidade. Legenda até 600 caracteres. Último card = checklist para salvar (3 itens com data e dia da semana): 0 salvamento em 10 posts, então o card de salvar precisa ser útil sozinho, como lista de conferência.
-- 5x2: só publicar depois do resultado do STF (julgamento virtual até ter 15/12, 23h59). Se não houver resultado, dizer "regra em vigor hoje" e não recomendar o dia de 8h24.
-- Horário: carrossel às 12h; Reels às 18h30. Ritmo: seg a sex.
-- Reels da semana (qua 16/12, 18h30, 20 a 25 s, legenda na tela). Gancho de 3 s: "Sexta, 18/12: 4 pagamentos da sua folha vencem no mesmo dia." Cenas: 1) 2ª parcela do 13º e INSS do 13º; 2) INSS e IRRF da folha e FGTS de novembro (o dia 20 é domingo, por isso antecipa); 3) checklist na tela e "Manda DIAGNÓSTICO no direct". Plano B: se o áudio não estiver pronto até qua 16/12, 12h, publicar a versão só com texto na tela, sem narração (não usar música em alta: pode não ser liberada para conta comercial).
-- Teste da semana: capa com o público escrito no topo ("PARA QUEM TEM FUNCIONÁRIO") em todos os carrosséis. Medir alcance, envios e salvamentos 48 h depois, contra a média de 12,2 contas de 07 a 11/12.
-- Evitar: superlativos, promessas, preços e comparação com outros escritórios (NBC PG 01); nome de cliente ou contato (repositório público).
+Valem para posts, cards de compartilhar e Reels de 21 a 31/12. Atualizadas toda segunda pela rotina "Líder de marketing".
+- Públicos e temas, nesta ordem: quem pensa em trocar de contador em janeiro (5 documentos até qui 31/12), Lucro Presumido e a CBS (janeiro ou março: conferir o STF na manhã do post e escrever "ainda não decidido" se não houver decisão) e a Agenda de janeiro (qui 31/12). MEI (desenquadramento de 4 a 29/01) só em story.
+- Dias: terça a quinta (qua e qui deram 21 e 32 contas; seg e sex, 6 e 3). Sem post em 24, 25 e 26/12. Carrossel às 12h; Reels às 18h30.
+- Gancho: público + prazo na 1ª linha. O 1º card já traz a resposta ("Ainda é janeiro") e o último é checklist para salvar (3 itens com data e dia da semana): 0 salvamento em 15 posts seguidos.
+- Hashtags: só as 5 de cidade. Legenda até 600 caracteres.
+- REELS: o único formato que passou de 100 contas (5x2, 30/11: 122) e não sai há 3 semanas porque espera o áudio. A partir de agora a versão padrão é SÓ TEXTO NA TELA, sem narração e sem música em alta; a narração entra só se o áudio já estiver no repositório na hora de gerar o vídeo. Nunca deixar o Reels parado em "aguardando_audio".
+- Reels da semana (qua 23/12, 18h30, 15 a 20 s, texto grande na tela). Tema: trocar de contador em janeiro. Gancho de 3 s: "Vai trocar de contador em janeiro? Separe 5 documentos até 31/12." Cenas: 1) por que agora: janeiro tem o fechamento do ano e sem os arquivos a troca atrasa; 2) os 5 documentos na tela, um por segundo (balancete e livros de 2026; guias pagas e parcelamentos; folha, eSocial e FGTS; procurações no e-CAC e na prefeitura; certificado digital); 3) "Manda DIAGNÓSTICO no direct: em 45 minutos a gente confere o que falta."
+- Teste da semana: Reels só texto contra o Reels narrado de 30/11. Medir contas alcançadas e envios 48 h depois; passou se tiver mais de 50 contas (3 vezes a média de 15,5 dos carrosséis).
+- Agenda de janeiro (qui 31/12): última linha da legenda "Salve para conferir no dia 20"; é o post para fixar no perfil.
+- Evitar: superlativos, promessas, preços e comparação com outros escritórios, inclusive em "trocar de contador" (falar do processo, nunca do contador anterior) (NBC PG 01); nome de cliente ou contato (repositório público).
 <!-- DIRETRIZES-FIM -->
 
 ## 1. Logo (regra que não muda)
