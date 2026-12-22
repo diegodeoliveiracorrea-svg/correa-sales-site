@@ -1,0 +1,74 @@
+{
+  "nome": "trocar_contador_janeiro_reels",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "fundo": "escuro",
+      "tag": "Para quem vai trocar de contador",
+      "titulo": "Vai trocar de contador em janeiro?<br>Separe <em>5 documentos até 31/12.</em>",
+      "caixa": {
+        "rotulo": "Separe até",
+        "valor": "31/12",
+        "nota": "quinta-feira"
+      },
+      "fala": "Vai trocar de contador em janeiro? Separe cinco documentos até quinta, dia trinta e um."
+    },
+    {
+      "tipo": "lista",
+      "fundo": "claro",
+      "tag": "Por que agora",
+      "titulo": "Janeiro é mês<br><em>de fechar o ano.</em>",
+      "itens": [
+        "Balanço e declarações de 2026",
+        "Sem os arquivos, a troca atrasa"
+      ],
+      "fala": "Janeiro é mês de fechar o ano, e sem os arquivos a troca atrasa."
+    },
+    {
+      "tipo": "tabela",
+      "fundo": "escuro",
+      "tag": "Os 5 documentos",
+      "titulo": "Peça antes<br><em>da virada.</em>",
+      "linhas": [
+        [
+          "Contabilidade",
+          "Balancete e livros"
+        ],
+        [
+          "Impostos",
+          "Guias e parcelamentos"
+        ],
+        [
+          "Pessoal",
+          "Folha, eSocial e FGTS"
+        ],
+        [
+          "Acessos",
+          "Procurações e certificado"
+        ]
+      ],
+      "nota": "Procurações no e-CAC e na prefeitura e o certificado digital da empresa.",
+      "fala": "Balancete e livros, guias pagas e parcelamentos, folha com eSocial e FGTS, procurações e o certificado digital."
+    },
+    {
+      "tipo": "lista",
+      "fundo": "claro",
+      "tag": "Como combinar",
+      "titulo": "Uma troca<br><em>sem susto.</em>",
+      "itens": [
+        "Data de corte: 31/12",
+        "Saída combinada por escrito",
+        "Novo contador com acesso no e-CAC"
+      ],
+      "fala": "Combine a data de corte, formalize por escrito e passe o acesso ao novo contador."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Quer conferir<br><em>o que falta?</em>",
+      "texto": "Em 45 minutos, a Corrêa Sales confere os documentos da sua empresa.",
+      "botao": "MANDA DIAGNÓSTICO NO DIRECT",
+      "base": "Base: NBC PG 01 (CFC), item 5, alínea l: o contador não pode reter livros, papéis e arquivos do cliente. Conteúdo informativo, não substitui a análise do seu caso.",
+      "fala": "Manda DIAGNÓSTICO no direct: em quarenta e cinco minutos a gente confere o que falta."
+    }
+  ]
+}
