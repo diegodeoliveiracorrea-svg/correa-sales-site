@@ -1,0 +1,83 @@
+{
+ "nome": "trocar_contador_janeiro",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem vai trocar de contador",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Para quem vai trocar de contador",
+   "titulo": "Vai trocar de contador em janeiro? <em>Peça 5 documentos até 31 de dezembro.</em>",
+   "texto": "A troca pode ser em qualquer mês. Em janeiro, sua empresa fecha 2026: com os arquivos em mãos até quinta-feira, 31 de dezembro, nada fica para trás."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Por que agora",
+   "titulo": "Janeiro é mês <em>de fechar o ano.</em>",
+   "blocos": [
+    {"caixa": "Balanço de 2026", "texto": "O novo contador precisa do <b>balancete e dos livros</b> até 31/12 para fechar o ano."},
+    {"caixa": "Simples Nacional", "texto": "A opção para 2027 vai até <b>sexta, 29 de janeiro</b>. Sem os dados, a análise atrasa."},
+    {"caixa_dourada": "Data de corte", "texto": "Combine que o contador atual fecha <b>dezembro</b> e o novo assume <b>janeiro</b>."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Os 5 documentos",
+   "titulo": "Peça antes <em>da virada.</em>",
+   "blocos": [
+    {"tabela": [
+      ["1. Contabilidade", "Balancete e livros de 2026"],
+      ["2. Impostos", "Guias pagas e parcelamentos"],
+      ["3. Pessoal", "Folha, eSocial e FGTS"],
+      ["4. Acessos", "Procurações no e-CAC e na prefeitura"],
+      ["5. Certificado", "Certificado digital da empresa"]
+    ]},
+    {"nota": "Peça também as declarações entregues em 2026 e os recibos."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Como combinar",
+   "titulo": "Uma troca <em>sem susto.</em>",
+   "blocos": [
+    {"caixa": "Leia o contrato", "texto": "Veja o <b>prazo de aviso prévio</b> antes de comunicar a saída."},
+    {"caixa": "Tudo por escrito", "texto": "Comunique a saída e envie a <b>lista do que precisa ser entregue</b> por e-mail."},
+    {"caixa_dourada": "Os documentos são da empresa", "texto": "O Código de Ética do Contador proíbe <b>reter abusivamente</b> livros, papéis e arquivos do cliente."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Depois da virada",
+   "titulo": "Acesso novo, <em>acesso antigo fechado.</em>",
+   "blocos": [
+    {"caixa": "e-CAC e prefeitura", "texto": "Cadastre a <b>procuração do novo contador</b> e cancele a antiga."},
+    {"caixa": "Certificado e senhas", "texto": "Confira quem tem o certificado digital e <b>troque as senhas</b> dos sistemas."},
+    {"caixa_dourada": "Conferência", "texto": "O novo contador revisa os últimos meses e mostra o que estiver pendente."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "Três passos <em>até quinta.</em>",
+   "blocos": [
+    {"tabela": [
+      ["Quarta, 23/12", "Leia o aviso prévio do contrato"],
+      ["Segunda, 28/12", "Peça os 5 documentos por escrito"],
+      ["Quinta, 31/12", "Receba os arquivos e feche a data"]
+    ]},
+    {"nota": "Base: NBC PG 01 (Código de Ética Profissional do Contador, CFC), itens 4, alínea l, e 5, alínea l; LC 123/2006, art. 16, § 2º. Conteúdo informativo, não substitui a análise do seu caso."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quer conferir <em>o que falta?</em>",
+   "texto": "Em 45 minutos, a Corrêa Sales confere os documentos e o contrato da sua empresa.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}

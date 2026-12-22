@@ -1,0 +1,12 @@
+{
+ "nome": "trocar_contador_janeiro_compartilhar",
+ "paleta": "padrao",
+ "tag": "Trocar de contador",
+ "titulo": "Vai trocar em janeiro? <em>Peça 5 documentos até 31/12.</em>",
+ "itens": [
+  "<b>Balancete e livros</b> de 2026",
+  "<b>Guias, parcelamentos</b> e folha com eSocial e FGTS",
+  "<b>Procurações e certificado</b> digital da empresa"
+ ],
+ "rodape": "Salve e envie para quem vai trocar de contador"
+}
