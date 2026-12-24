@@ -1,0 +1,12 @@
+{
+ "nome": "abrir_empresa_simples_2027_compartilhar",
+ "paleta": "padrao",
+ "tag": "Abrir empresa · 2027",
+ "titulo": "Vai abrir empresa em janeiro? <em>Peça o Simples junto com o CNPJ.</em>",
+ "itens": [
+  "A opção é feita <b>no próprio pedido do CNPJ</b>",
+  "Se esquecer, <b>só no próximo período</b> de opção",
+  "Pendência: <b>30 dias</b> para resolver"
+ ],
+ "rodape": "Salve e envie para quem vai abrir empresa"
+}

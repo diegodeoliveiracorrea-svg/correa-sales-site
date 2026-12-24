@@ -1,0 +1,73 @@
+{
+ "nome": "abrir_empresa_simples_2027",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem vai abrir empresa",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Abrir empresa · 2027",
+   "titulo": "Vai abrir sua empresa em janeiro? <em>Peça o Simples no mesmo pedido.</em>",
+   "texto": "Se deixar para depois, sua empresa pode ficar o resto de 2027 fora do Simples."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O que mudou",
+   "titulo": "A opção é feita <em>na hora do CNPJ.</em>",
+   "blocos": [
+    {"caixa": "Desde 1º de dezembro de 2025", "texto": "A empresa nova marca a opção pelo Simples <b>no próprio pedido de inscrição do CNPJ</b>, pela Redesim."},
+    {"caixa_dourada": "Pedido aprovado", "texto": "O Simples vale <b>desde a data de abertura do CNPJ</b>."},
+    {"nota": "MEI tem regra própria: a formalização já inclui o Simei."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Se esquecer",
+   "titulo": "Só no próximo <em>período de opção.</em>",
+   "blocos": [
+    {"caixa": "A janela de 2027 já fechou", "texto": "Empresas já abertas pediram o Simples de <b>1º de setembro a 15 de outubro de 2026</b>."},
+    {"caixa_dourada": "Quem abre sem marcar", "texto": "Segue a regra das empresas já abertas e <b>espera o próximo período</b>, pagando por outro regime até lá."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "A conta em reais",
+   "titulo": "Serviço de <em>R$ 15 mil por mês.</em>",
+   "blocos": [
+    {"tabela": [["Simples (Anexo III, 6%)", "R$ 900"], ["Lucro Presumido: IRPJ, CSLL, PIS e Cofins", "R$ 1.699,50"]]},
+    {"texto": "No Presumido ainda entram <b>o ISS da prefeitura e 20% de INSS sobre o pró-labore</b>. No Simples, os dois já estão na guia."},
+    {"nota": "Exemplo de janeiro de 2027, antes da CBS. A atividade e a folha mudam a conta."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Pedido com pendência",
+   "titulo": "30 dias <em>para resolver.</em>",
+   "blocos": [
+    {"caixa": "Regularizar", "texto": "Até <b>30 dias</b> da inscrição no CNPJ."},
+    {"caixa": "Contestar", "texto": "Até <b>20 dias úteis</b> da inscrição no CNPJ."},
+    {"caixa_dourada": "Atenção", "texto": "O pedido feito na abertura <b>não pode ser cancelado</b>."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "Antes de pedir <em>o CNPJ.</em>",
+   "blocos": [
+    {"tabela": [["Antes do pedido", "Atividade permitida no Simples"], ["Ex.: segunda, 4/01", "CNPJ pedido com o Simples"], ["Até quarta, 3/02", "Pendências resolvidas"]]},
+    {"nota": "Base: LC 123/2006, arts. 16 e 17; Res. CGSN 194/2026; Roteiro da opção pelo Simples Nacional para 2027 (Receita Federal); Leis 9.249/1995 e 9.718/1998. Conteúdo informativo, não substitui a análise do seu caso."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Vai abrir empresa em 2027? <em>Comece no regime certo.</em>",
+   "texto": "A Corrêa Sales confere a atividade e o regime antes do pedido do CNPJ.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}
