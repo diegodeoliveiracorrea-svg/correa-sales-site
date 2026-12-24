@@ -2,7 +2,7 @@
   "semana": "2026-12-22",
   "nome": "trocar_contador_janeiro_reels",
   "titulo": "Vai trocar de contador em janeiro? Separe 5 documentos até 31/12",
-  "status": "aguardando_audio",
+  "status": "sem_audio",
   "link_audio": "https://elevenlabs.io/app/speech-synthesis/text-to-speech",
   "publicar_em": "2026-12-23T18:30:00-03:00",
   "grupo": null,
