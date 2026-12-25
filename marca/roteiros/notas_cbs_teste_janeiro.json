@@ -1,0 +1,73 @@
+{
+ "nome": "notas_cbs_teste_janeiro",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem empresa no Lucro Presumido",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Lucro Presumido · janeiro",
+   "titulo": "Sua nota de janeiro mostra CBS e IBS. <em>Mas você ainda não paga.</em>",
+   "texto": "O valor na nota é só teste até 28 de fevereiro de 2027. No caixa, seguem PIS e Cofins."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O que a Receita confirmou",
+   "titulo": "As notas continuam <em>com o destaque.</em>",
+   "blocos": [
+    {"caixa": "Comunicado de 23 de dezembro", "texto": "Receita Federal e Comitê Gestor do IBS: o cronograma das notas <b>foi mantido</b>, inclusive para as que mudam em 1º de janeiro."},
+    {"caixa_dourada": "Teste até domingo, 28/02", "texto": "CBS de <b>10,4%</b> e IBS de <b>0,1%</b> aparecem na nota, <b>sem cobrança</b>."},
+    {"nota": "Este post completa o de 22/12: a cobrança da CBS começa na segunda, 1º de março."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "A conta em reais",
+   "titulo": "Uma nota <em>de R$ 10 mil.</em>",
+   "blocos": [
+    {"tabela": [["CBS destacada (10,4%)", "R$ 1.040 · não paga"], ["IBS destacado (0,1%)", "R$ 10 · não paga"], ["PIS e Cofins (3,65%)", "R$ 365 · paga"]]},
+    {"caixa_dourada": "O que sai do caixa", "texto": "<b>R$ 365</b> de PIS e Cofins, até <b>quinta, 25/02</b>. O ISS segue como hoje."},
+    {"nota": "Exemplo de janeiro de 2027, sem redutor de alíquota."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O que fazer agora",
+   "titulo": "Confira o emissor <em>antes do dia 1º.</em>",
+   "blocos": [
+    {"caixa": "Sistema de notas", "texto": "Peça ao fornecedor do sistema para <b>destacar CBS e IBS</b> com as alíquotas certas."},
+    {"caixa": "Cadastro", "texto": "Os sistemas ficam abertos para regularizar <b>até 28/02</b>, para evitar multa."},
+    {"caixa_dourada": "Errou na transição?", "texto": "Erros até 28/02 não são punidos <b>se a empresa cumprir o Programa de Conformidade</b>."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "E as outras empresas?",
+   "titulo": "Cada regime <em>tem sua regra.</em>",
+   "blocos": [
+    {"caixa": "Simples que paga só o DAS", "texto": "<b>Não precisa mudar nada</b> nas notas até 28/02."},
+    {"caixa": "Lucro Real", "texto": "O crédito de PIS e Cofins de janeiro e fevereiro <b>poderá ser usado na CBS</b> a partir de março."}
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "4 datas <em>do início de 2027.</em>",
+   "blocos": [
+    {"tabela": [["Sexta, 1º/01", "Notas com CBS e IBS (teste)"], ["Quinta, 25/02", "PIS e Cofins de janeiro"], ["Domingo, 28/02", "Fim do teste e do prazo do cadastro"], ["Segunda, 1º/03", "Começa a cobrança da CBS"]]},
+    {"nota": "Base: Comunicado Conjunto RFB e CGIBS de 23/12/2026; Atos Conjuntos RFB/CGIBS nº 4/2026, 5/2026, 7/2026 e 27/2026; Lei 9.718/1998. Conteúdo informativo, não substitui a análise do seu caso."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quer conferir suas notas <em>antes de janeiro?</em>",
+   "texto": "A Corrêa Sales confere o emissor, o cadastro e o caixa da sua empresa.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}

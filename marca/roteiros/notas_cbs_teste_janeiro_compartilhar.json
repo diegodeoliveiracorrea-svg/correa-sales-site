@@ -1,0 +1,12 @@
+{
+ "nome": "notas_cbs_teste_janeiro_compartilhar",
+ "paleta": "padrao",
+ "tag": "Lucro Presumido · janeiro",
+ "titulo": "A nota de janeiro mostra CBS e IBS. <em>Mas ainda não se paga.</em>",
+ "itens": [
+  "Destaque na nota é <b>teste até 28/02</b>",
+  "No caixa, seguem <b>PIS e Cofins</b>",
+  "Cobrança da CBS: <b>segunda, 1º/03</b>"
+ ],
+ "rodape": "Salve e envie para quem tem empresa no Lucro Presumido"
+}
