@@ -3,18 +3,19 @@
 Este é o padrão oficial dos posts. Qualquer pessoa ou agente que for criar arte segue este arquivo.
 
 <!-- DIRETRIZES-INICIO -->
-## 0. Diretrizes de conteúdo da semana (Líder de marketing, 21/12/2026)
+## 0. Diretrizes de conteúdo da semana (Líder de marketing, 28/12/2026)
 
-Valem para posts, cards de compartilhar e Reels de 21 a 31/12. Atualizadas toda segunda pela rotina "Líder de marketing".
-- Públicos e temas, nesta ordem: quem pensa em trocar de contador em janeiro (5 documentos até qui 31/12), Lucro Presumido e a CBS (janeiro ou março: conferir o STF na manhã do post e escrever "ainda não decidido" se não houver decisão) e a Agenda de janeiro (qui 31/12). MEI (desenquadramento de 4 a 29/01) só em story.
-- Dias: terça a quinta (qua e qui deram 21 e 32 contas; seg e sex, 6 e 3). Sem post em 24, 25 e 26/12. Carrossel às 12h; Reels às 18h30.
-- Gancho: público + prazo na 1ª linha. O 1º card já traz a resposta ("Ainda é janeiro") e o último é checklist para salvar (3 itens com data e dia da semana): 0 salvamento em 15 posts seguidos.
-- Hashtags: só as 5 de cidade. Legenda até 600 caracteres.
-- REELS: o único formato que passou de 100 contas (5x2, 30/11: 122) e não sai há 3 semanas porque espera o áudio. A partir de agora a versão padrão é SÓ TEXTO NA TELA, sem narração e sem música em alta; a narração entra só se o áudio já estiver no repositório na hora de gerar o vídeo. Nunca deixar o Reels parado em "aguardando_audio".
-- Reels da semana (qua 23/12, 18h30, 15 a 20 s, texto grande na tela). Tema: trocar de contador em janeiro. Gancho de 3 s: "Vai trocar de contador em janeiro? Separe 5 documentos até 31/12." Cenas: 1) por que agora: janeiro tem o fechamento do ano e sem os arquivos a troca atrasa; 2) os 5 documentos na tela, um por segundo (balancete e livros de 2026; guias pagas e parcelamentos; folha, eSocial e FGTS; procurações no e-CAC e na prefeitura; certificado digital); 3) "Manda DIAGNÓSTICO no direct: em 45 minutos a gente confere o que falta."
-- Teste da semana: Reels só texto contra o Reels narrado de 30/11. Medir contas alcançadas e envios 48 h depois; passou se tiver mais de 50 contas (3 vezes a média de 15,5 dos carrosséis).
-- Agenda de janeiro (qui 31/12): última linha da legenda "Salve para conferir no dia 20"; é o post para fixar no perfil.
-- Evitar: superlativos, promessas, preços e comparação com outros escritórios, inclusive em "trocar de contador" (falar do processo, nunca do contador anterior) (NBC PG 01); nome de cliente ou contato (repositório público).
+Valem para posts, cards de compartilhar e Reels de 28/12/2026 a 03/01/2027. Atualizadas toda segunda pela rotina "Líder de marketing".
+- REGRA DA SEMANA, PÚBLICO AMPLO NA 1ª LINHA: os ganchos amplos renderam 7 vezes mais que os de nicho em dezembro ("Tem funcionário?" 27, 22 e 21 contas; "Tem empresa no Simples?" 32 e 23) contra 3 a 4 contas para Lucro Presumido, troca de contador, MEI e ICMS. Comece por "Tem funcionário?" ou "Tem empresa no Simples?"; o nicho entra na 2ª linha ou em story.
+- Temas, nesta ordem: folha de janeiro (salário mínimo de R$ 1.743, decreto de 24/12/2026; hora no piso R$ 8,30 pelo divisor 210; licença-paternidade de 10 dias), Agenda de janeiro (qui 31/12, post para fixar) e abrir empresa com o Simples em janeiro. Lucro Presumido e CBS: só para quem já é cliente, por WhatsApp.
+- Dias: terça a quinta, carrossel às 12h. Sem post na sex 01/01. Feriado não é dia de teste.
+- Card final: checklist para salvar (3 itens com data e dia da semana). Legenda até 600 caracteres; só as 5 hashtags de cidade.
+- REELS: 4 semanas sem publicar porque a rotina espera o áudio. "sem_audio" NÃO é motivo para adiar: gere com `python3 marca/reels.py <roteiro> <saida>` SEM `--audio` (texto grande na tela, sem música em alta). Narração só se o áudio já estiver no repositório.
+- Reels da semana, PRONTO: roteiro `marca/roteiros/folha_janeiro_2027_reels.json` e vídeo só texto `assets/social/2026-12/folha_janeiro_2027_reels.mp4` (28 s, capa `_capa.jpg`). Publicar qua 30/12 ou ter 05/01, às 18h30, depois do ok dos sócios. Gancho de 3 s: "Tem funcionário? A folha de janeiro muda em 3 pontos." Cenas: 1) salário mínimo de R$ 1.621 para R$ 1.743; 2) mês R$ 1.743, dia R$ 58,10, hora R$ 8,30; 3) checklist (maior piso entre mínimo, RJ e convenção; licença de 10 dias; horista pelo divisor 210) e CTA.
+- Teste da semana: Reels só texto com público amplo contra a média dos carrosséis (11,3 contas). Medir contas e envios 48 h depois; passou se tiver mais de 50 contas.
+- IA: nenhuma imagem realista de pessoa ou lugar gerada por IA (o Instagram deixou de recomendar conteúdo realista de IA sem rótulo desde 02/12/2026). Se o Reels usar voz do ElevenLabs, marque o rótulo "IA" ao publicar.
+- Google: escreva o título do blog e a 1ª linha da legenda como a pergunta completa do dono ("Tenho funcionário que ganha por hora: quanto pago em janeiro?"); as buscas longas cresceram em 2026 (Google, 09/12).
+- Evitar: superlativos, promessas, preços e comparação com outros escritórios (NBC PG 01); nome de cliente ou contato (repositório público).
 <!-- DIRETRIZES-FIM -->
 
 ## 1. Logo (regra que não muda)
