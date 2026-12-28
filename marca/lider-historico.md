@@ -53,3 +53,13 @@
 - Pedidos: ok nas pautas 2 e 3 (hoje, 18h); registrar e responder os 4 cliques (ter 22/12); mensagem de fim de ano com link de avaliação (qua 23/12).
 - Aula: link do WhatsApp na bio e post fixado.
 - Conferir em 28/12: Reels só texto publicado e com mais de 50 contas; Agenda de janeiro saiu de "rascunho" na fila; cliques registrados; avaliações; visitas do site depois do core update; 1º salvamento.
+
+## 28/12/2026
+- Gargalo: alcance (40 contas na semana, meta 1.500; 11,3 por post, meta 120; 0 salvamento em 18 posts seguidos) e visita → contato (33 visitas, 0 clique em 12 dias; 0 diagnóstico em dezembro). 87 seguidores; 1 avaliação; Google trouxe 5 visitas em 4 semanas.
+- Semana anterior: Reels só texto NÃO saiu (4ª semana; a rotina marcou "sem_audio, fica para a próxima" apesar da diretriz); troca de contador teve 3 contas e Lucro Presumido 4 (nicho), Natal na 5x2 teve 27 (amplo); 3 posts de 29 a 31/12 seguem em "rascunho" na fila; cliques não registrados; avaliações não chegaram.
+- Mercado: core update de dezembro concluído em 18/12 (Google, oficial) → comparar a partir de 28/12, e novo update previsto para janeiro (relato) → acompanhar; Instagram deixou de recomendar IA realista sem rótulo desde 02/12 (relatos) → adotar; buscas de mais de 15 palavras triplicaram (Google, 09/12) → adotar títulos em pergunta completa; relatório de engajamento dos posts no Perfil da Empresa (nov) → adotar com o post da Agenda; WhatsApp em beta (Green API 08/12) → ignorar; vídeo curto, IA e CFC sem novidade oficial.
+- Decisão principal: público amplo na 1ª linha ("Tem funcionário?", "Tem empresa no Simples?"), nicho só na 2ª linha, story ou WhatsApp.
+- Feito: Reels só texto "folha de janeiro" gerado (assets/social/2026-12/folha_janeiro_2027_reels.mp4, 28 s), sem entrar na fila; diretrizes com o comando para gerar Reels sem áudio.
+- Pedidos: ok nos 3 rascunhos de 29 a 31/12 (hoje, 18h); ok no Reels e publicação qua 30/12, 18h30, ou autorizar a mudança do prompt da rotina de Reels; mensagem de Ano-Novo com link de avaliação (qua 30/12).
+- Aula: link curto de avaliação do Google no celular, em 1 minuto.
+- Conferir em 04/01 (1ª segunda: auditoria de SEO e IA): Reels publicado e com mais de 50 contas; 3 rascunhos aprovados; posts com público amplo acima de 20 contas; avaliações; visitas do Google depois do core update; 1º salvamento (Agenda de janeiro).
