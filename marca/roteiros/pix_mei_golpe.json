@@ -1,0 +1,24 @@
+{"nome":"pix_mei_golpe","paleta":"padrao","rodape_final":"Salve e envie para quem tem MEI",
+"cards":[
+{"tipo":"capa","fundo":"escuro","tag":"Para quem tem MEI","titulo":"Recebeu link do Pix MEI de R$ 5 mil? <em>Não clique: o cadastro ainda não abriu.</em>","texto":"O governo confirma: o programa está em preparação, sem inscrição, sem edital e sem dinheiro liberado. E ninguém cobra taxa por ele."},
+{"tipo":"conteudo","fundo":"claro","tag":"O que é de verdade","titulo":"Um apoio <em>que ainda não começou.</em>","blocos":[
+ {"caixa":"Até R$ 5 mil, sem devolução","texto":"Para máquinas, ferramentas e insumos. <b>Não é para todo MEI</b>: a meta é cerca de 1 milhão de MEIs de 2027 a 2030."},
+ {"caixa":"Prioridade anunciada","texto":"Mulheres e MEIs que faturam <b>até R$ 40.500 por ano</b>. As regras ainda serão definidas."},
+ {"nota":"Fonte: Ministério do Empreendedorismo (MEMP), página oficial do PixMEI, atualizada em 17/11/2026."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Situação em 28 de dezembro","titulo":"Hoje não existe <em>cadastro nem pagamento.</em>","blocos":[
+ {"tabela":[["Inscrições","Não abertas"],["Edital com as regras","Não publicado"],["Início do programa","Previsto para 2027"]]},
+ {"caixa_dourada":"Quando abrir","texto":"O pedido será pelo canal oficial, em endereço que termina em <b>gov.br</b>. A seleção será feita com o Sebrae."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Como é o golpe","titulo":"Três sinais <em>de mensagem falsa.</em>","blocos":[
+ {"caixa":"1. Liberação imediata","texto":"Promete <b>R$ 5 mil na conta agora</b> ou parcelas todo mês."},
+ {"caixa":"2. Link para cadastro","texto":"Pede para clicar e informar <b>CPF, CNPJ, dados do banco ou senha</b>."},
+ {"caixa":"3. Taxa para liberar","texto":"Cobra <b>um Pix de taxa</b>, depósito antecipado ou cadastro de chave."},
+ {"nota":"O governo informa que não cobra nenhum valor para participar do programa ou receber o recurso."}]},
+{"tipo":"conteudo","fundo":"escuro","tag":"Se já caiu","titulo":"Aja <em>no mesmo dia.</em>","blocos":[
+ {"caixa":"1. Ligue para o seu banco","texto":"Peça a <b>contestação do Pix</b> pelo canal oficial do banco."},
+ {"caixa":"2. Troque as senhas","texto":"Se passou senha ou código, troque <b>na hora</b> e avise o banco."},
+ {"caixa":"3. Guarde as provas","texto":"Prints, número e link. Registre o <b>boletim de ocorrência</b>."}]},
+{"tipo":"conteudo","fundo":"claro","tag":"Checklist para salvar","titulo":"Antes de clicar <em>em qualquer link.</em>","blocos":[
+ {"tabela":[["Pediu taxa?","Não pague"],["Pediu dados por link?","Não preencha"],["Quer conferir?","gov.br/memp"]]},
+ {"nota":"Base: MEMP, notícia de 29/10/2026 e página do PixMEI (17/11/2026); Secom, Brasil contra Fake (29/10/2026). Conteúdo informativo, não substitui a análise do seu caso."}]},
+{"tipo":"cta","titulo":"Recebeu mensagem <em>em nome do governo?</em>","texto":"Antes de pagar ou enviar dados, mande para a Corrêa Sales conferir com você.","botao":"MANDA DIAGNÓSTICO NO DIRECT"}
+]}
