@@ -1,0 +1,146 @@
+{
+ "nome": "mei_perdao_confira",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem MEI",
+ "cards": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Para quem tem MEI",
+   "titulo": "Sua dívida do MEI foi perdoada? <em>Confira o extrato desde 10 de janeiro.</em>",
+   "texto": "O perdão é automático desde 1º de janeiro de 2027. Mas não cobre tudo, e pode ser cancelado se você atrasar o DAS."
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "O que foi perdoado",
+   "titulo": "Só a parte <em>do INSS.</em>",
+   "blocos": [
+    {
+     "caixa": "Contribuição do DAS",
+     "texto": "A parte previdenciária, <b>código 1573</b>, vencida <b>até 13/10/2026</b>."
+    },
+    {
+     "caixa": "Na dívida ativa ou não",
+     "texto": "Vale para o débito já inscrito na PGFN e para o que ainda está na Receita."
+    },
+    {
+     "caixa_dourada": "Sem pedido e sem taxa",
+     "texto": "Mensagem pedindo Pix para <b>“liberar o perdão”</b> é golpe."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "O que fica fora",
+   "titulo": "Isso você <em>continua devendo.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "ISS (serviços)",
+       "Continua"
+      ],
+      [
+       "ICMS (comércio e indústria)",
+       "Continua"
+      ],
+      [
+       "DAS vencido depois de 13/10/2026",
+       "Continua"
+      ]
+     ]
+    },
+    {
+     "caixa_dourada": "Atenção",
+     "texto": "Os DAS de <b>setembro, outubro e novembro de 2026</b> venceram depois dessa data e não entram no perdão."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "A conta em reais",
+   "titulo": "Exemplo: prestador de serviço <em>sem pagar desde março de 2026.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "6 meses de INSS (mar. a ago.)",
+       "Perdoado R$ 486,30"
+      ],
+      [
+       "6 meses de ISS (mar. a ago.)",
+       "Deve R$ 30,00"
+      ],
+      [
+       "3 DAS cheios (set. a nov.)",
+       "Deve R$ 258,15"
+      ]
+     ]
+    },
+    {
+     "caixa": "Continua devendo",
+     "texto": "<b>R$ 288,15</b>, mais juros e multa."
+    },
+    {
+     "nota": "Em 2026: INSS de R$ 81,05, ISS de R$ 5,00 e DAS de R$ 86,05 por mês, sem acréscimos. No comércio e na indústria, troque o ISS pelo ICMS de R$ 1,00."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "escuro",
+   "tag": "Como conferir",
+   "titulo": "Olhe <em>em dois lugares.</em>",
+   "blocos": [
+    {
+     "caixa": "1. Regularize, da PGFN",
+     "texto": "Dívida já inscrita em dívida ativa. O extrato aparece zerado <b>a partir de 10/01/2027</b>."
+    },
+    {
+     "caixa": "2. Portal de Serviços da Receita",
+     "texto": "Débito que ainda não foi para a dívida ativa."
+    },
+    {
+     "caixa_dourada": "Tem processo na Justiça?",
+     "texto": "Para ter o perdão, é preciso <b>desistir da ação</b>, sem pagar honorários."
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "fundo": "claro",
+   "tag": "Checklist para salvar",
+   "titulo": "Para não perder <em>o perdão.</em>",
+   "blocos": [
+    {
+     "tabela": [
+      [
+       "Quarta, 20/01",
+       "DAS de dezembro de 2026"
+      ],
+      [
+       "Todo dia 20, de fev. a jul.",
+       "DAS de jan. a jun. de 2027"
+      ],
+      [
+       "Atrasou algum desses seis?",
+       "Perdão cancelado"
+      ]
+     ]
+    },
+    {
+     "nota": "Regra para quem continua com o MEI ativo. Valores já pagos não são devolvidos. Na cidade do Rio, 20/01 é feriado: pague até terça, 19/01. Base: Lei Complementar nº 238/2026; Portaria Conjunta RFB/PGFN nº 740/2026; PGFN e Ministério do Empreendedorismo (22/12/2026). Conteúdo informativo, não substitui a análise do seu caso."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Sobrou dívida <em>no seu MEI?</em>",
+   "texto": "A Corrêa Sales confere o extrato com você e organiza o que ficou fora do perdão.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"
+  }
+ ]
+}
