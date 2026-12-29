@@ -1,0 +1,73 @@
+{
+ "nome": "folha_janeiro_narrado_reels",
+ "cenas": [
+  {
+   "tipo": "capa",
+   "fundo": "escuro",
+   "tag": "Para quem tem funcionário",
+   "titulo": "Tem funcionário?<br>A folha de janeiro <em>muda em 3 pontos.</em>",
+   "caixa": {
+    "rotulo": "Vale desde",
+    "valor": "1º/01",
+    "nota": "sexta-feira"
+   },
+   "fala": "Tem funcionário? Em janeiro, a sua folha muda em três pontos."
+  },
+  {
+   "tipo": "valor",
+   "fundo": "claro",
+   "tag": "1 · Salário mínimo de 2027",
+   "titulo": "O piso nacional <em>sobe R$ 122.</em>",
+   "rotulo": "Salário mínimo",
+   "de": 1621,
+   "para": 1743,
+   "formato": "moeda",
+   "selo": "+7,5%",
+   "dourado": false,
+   "nota": "Decreto 13.219, de 23/12/2026",
+   "fala": "Um: o salário mínimo vai de mil seiscentos e vinte e um para mil setecentos e quarenta e três reais."
+  },
+  {
+   "tipo": "tabela",
+   "fundo": "escuro",
+   "tag": "2 · Quem ganha por dia ou por hora",
+   "titulo": "Refaça a conta<br><em>no piso novo.</em>",
+   "linhas": [
+    [
+     "Mês",
+     "R$ 1.743,00"
+    ],
+    [
+     "Dia",
+     "R$ 58,10"
+    ],
+    [
+     "Hora (divisor 210)",
+     "R$ 8,30"
+    ]
+   ],
+   "nota": "Divisor 210: jornada de até 42 horas por semana desde 16/12/2026.",
+   "fala": "Dois: quem ganha por dia ou por hora tem a conta refeita. No piso, a hora vai a oito e trinta."
+  },
+  {
+   "tipo": "lista",
+   "fundo": "claro",
+   "tag": "3 · Antes de fechar a folha",
+   "titulo": "Confira<br><em>3 itens.</em>",
+   "itens": [
+    "Vale o maior: mínimo, piso do RJ ou convenção",
+    "Licença-paternidade: 10 dias",
+    "Horista: hora pelo divisor 210"
+   ],
+   "fala": "Três: confira o piso da convenção, a licença-paternidade de dez dias e a hora do horista."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quer conferir<br><em>a sua folha?</em>",
+   "texto": "A Corrêa Sales confere a folha de janeiro da sua empresa.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT",
+   "base": "Base: Decreto 13.219/2026 (salário mínimo de 2027: R$ 1.743, dia R$ 58,10, hora R$ 8,30 pelo divisor 210), Lei 15.371/2026 (licença-paternidade de 10 dias a partir de 1º/01/2027) e jornada de até 42 horas desde 16/12/2026. Conteúdo informativo, não substitui a análise do seu caso.",
+   "fala": "Manda DIAGNÓSTICO no direct e a gente confere a sua folha de janeiro."
+  }
+ ]
+}

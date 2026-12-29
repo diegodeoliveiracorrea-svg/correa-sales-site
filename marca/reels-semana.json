@@ -1,10 +1,10 @@
 {
-  "semana": "2026-12-22",
-  "nome": "trocar_contador_janeiro_reels",
-  "titulo": "Vai trocar de contador em janeiro? Separe 5 documentos até 31/12",
-  "status": "sem_audio",
-  "link_audio": "https://elevenlabs.io/app/speech-synthesis/text-to-speech",
-  "publicar_em": "2026-12-23T18:30:00-03:00",
+  "semana": "2026-12-29",
+  "nome": "folha_janeiro_narrado_reels",
+  "titulo": "Tem funcionário? A folha de janeiro muda em 3 pontos",
+  "status": "aguardando_audio",
+  "link_audio": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=d3Xp8lzK6alk7Py4h6wo",
+  "publicar_em": "2026-12-31T18:30:00-03:00",
   "grupo": null,
   "token": null
 }
