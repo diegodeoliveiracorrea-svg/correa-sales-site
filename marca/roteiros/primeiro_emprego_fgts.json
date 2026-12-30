@@ -1,0 +1,45 @@
+{
+ "nome": "primeiro_emprego_fgts",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem vai contratar em 2027",
+ "cards": [
+  {"tipo": "capa", "fundo": "escuro", "tag": "Funcionários · 2027",
+   "titulo": "Vai contratar em 2027? <em>O FGTS do primeiro emprego pode cair para 2%.</em>",
+   "texto": "Vale para quem tem funcionário ou vai abrir a primeira vaga. Veja quem pode e o que conferir antes."},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "O que é",
+   "titulo": "Uma lei nova, <em>já em vigor.</em>",
+   "blocos": [
+    {"caixa": "Lei nº 15.601, de 28/12/2026", "texto": "Cria o <b>contrato de primeiro emprego</b> na CLT. Publicada em 29 de dezembro, vale desde a publicação."},
+    {"caixa_dourada": "Quem pode ser contratado", "texto": "Jovem de <b>18 a 29 anos</b> que <b>nunca teve carteira assinada</b>."},
+    {"nota": "Trabalho intermitente e avulso não contam como vínculo anterior."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "A conta em reais",
+   "titulo": "Um salário <em>de R$ 1.743.</em>",
+   "blocos": [
+    {"tabela": [["FGTS normal (8%)", "R$ 139,44"], ["Microempresa (2%)", "R$ 34,86"], ["Empresa de pequeno porte (4%)", "R$ 69,72"]]},
+    {"caixa_dourada": "Na microempresa", "texto": "<b>R$ 104,58 a menos por mês</b> de FGTS para cada jovem contratado."},
+    {"nota": "Valores por mês, sobre o salário mínimo de 2027. Demais empresas: 6%."}]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "E o INSS?",
+   "titulo": "No Simples, <em>só o FGTS cai.</em>",
+   "blocos": [
+    {"caixa": "INSS da empresa", "texto": "Fora do Simples, cai para <b>10%</b>. No <b>Simples e no MEI</b>, a lei não dá essa redução."},
+    {"caixa": "Contrato", "texto": "Prazo de <b>6 a 24 meses</b>, com jornada de até 8 horas por dia e 44 por semana."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "Só para vaga nova",
+   "titulo": "Quantos jovens <em>a empresa pode ter.</em>",
+   "blocos": [
+    {"tabela": [["Até 10 empregados", "1 jovem"], ["De 11 a 20 empregados", "2 jovens"], ["Acima de 20", "Até 10% do quadro"]]},
+    {"caixa": "Vaga nova", "texto": "A empresa precisa <b>manter a média de empregados de 2026</b>. Não vale trocar quem já trabalha."}]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Atenção",
+   "titulo": "O que pode <em>tirar o benefício.</em>",
+   "blocos": [
+    {"caixa": "Estudo", "texto": "Jovem fora da escola tem <b>2 meses</b> para apresentar matrícula. Se não apresentar, a empresa <b>perde o benefício</b>."},
+    {"caixa_dourada": "eSocial e FGTS Digital", "texto": "O Ministério do Trabalho ainda vai editar normas. <b>Confirme como informar o FGTS</b> antes da admissão."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "Checklist para salvar",
+   "titulo": "Antes de abrir <em>a vaga.</em>",
+   "blocos": [
+    {"tabela": [["Já", "Calcule a média de empregados de 2026"], ["Na seleção", "Confira idade, carteira e estudo do jovem"], ["Na admissão", "Confirme a alíquota no eSocial"]]},
+    {"nota": "Base: Lei 15.601/2026 (CLT, arts. 441-A a 441-M; Lei 8.212/1991, art. 23-A). Conteúdo informativo, não substitui a análise do seu caso."}]},
+  {"tipo": "cta", "titulo": "Vai abrir vaga <em>em 2027?</em>",
+   "texto": "A Corrêa Sales confere se a sua empresa pode usar o contrato e calcula o custo da contratação.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"}
+ ]
+}

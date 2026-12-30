@@ -1,0 +1,40 @@
+{
+ "nome": "simples_jan_fev_caixa",
+ "paleta": "padrao",
+ "rodape_final": "Salve e envie para quem tem empresa no Simples",
+ "cards": [
+  {"tipo": "capa", "fundo": "escuro", "tag": "Simples Nacional · 2027",
+   "titulo": "Tem empresa no Simples? <em>A tabela de 2026 continua. O imposto “quando recebe”, não.</em>",
+   "texto": "Em janeiro e fevereiro de 2027 o DAS segue como em 2026. Mas quem vende a prazo paga antes."},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "O que ficou para março",
+   "titulo": "Até 28 de fevereiro, <em>vale a tabela de 2026.</em>",
+   "blocos": [
+    {"caixa": "Resolução CGSN nº 200, de 28/12/2026", "texto": "Em janeiro e fevereiro o Simples segue com os <b>mesmos anexos e o mesmo DAS de 2026</b>, sem IBS e CBS."},
+    {"caixa_dourada": "A partir de segunda, 1º de março", "texto": "Voltam as regras da Reforma: <b>IBS e CBS no Simples</b> e os novos anexos."},
+    {"nota": "Este post atualiza o de 30/11 sobre o fim do regime de caixa."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "O que não foi adiado",
+   "titulo": "O imposto “quando recebe” <em>acaba em 1º de janeiro.</em>",
+   "blocos": [
+    {"tabela": [["Fim do regime de caixa", "Mantido"], ["Opção pelo Simples de set. e out. de 2026", "Mantida"], ["Sublimite único de R$ 3,6 milhões", "Mantido"]]},
+    {"caixa": "Na prática", "texto": "Desde 1º de janeiro, o DAS é calculado sobre o que você <b>vendeu e faturou</b>, não sobre o que recebeu."}]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "A conta em reais",
+   "titulo": "Venda de R$ 12 mil <em>em 4 parcelas.</em>",
+   "blocos": [
+    {"tabela": [["Antes: DAS de cada mês", "R$ 180 × 4"], ["Agora: DAS de janeiro", "R$ 720 de uma vez"]]},
+    {"caixa_dourada": "O total é o mesmo", "texto": "Muda <b>quando o dinheiro sai do caixa</b>: o imposto vem antes de você receber as parcelas."},
+    {"nota": "Exemplo simplificado, com alíquota efetiva de 6%. A sua depende do anexo e do faturamento dos últimos 12 meses."}]},
+  {"tipo": "conteudo", "fundo": "escuro", "tag": "E dezembro?",
+   "titulo": "O que ficou a receber <em>vai para o DAS de dezembro.</em>",
+   "blocos": [
+    {"caixa": "Regra de transição", "texto": "Quem estava no regime de caixa soma na apuração de dezembro de 2026 o que <b>ainda não recebeu</b> das vendas feitas até 31/12."},
+    {"caixa_dourada": "Vence quarta, 20 de janeiro", "texto": "Na cidade do Rio, 20/01 é feriado: <b>pague até terça, 19/01</b>."}]},
+  {"tipo": "conteudo", "fundo": "claro", "tag": "Checklist para salvar",
+   "titulo": "O que fazer <em>agora.</em>",
+   "blocos": [
+    {"tabela": [["Já", "Confirme se a empresa usava o regime de caixa"], ["Terça, 19/01", "DAS de dezembro, com o que ficou a receber"], ["A cada venda a prazo", "Separe o imposto no mês da nota"]]},
+    {"nota": "Base: Resoluções CGSN nº 196/2026 e nº 200/2026; LC 123/2006. Conteúdo informativo, não substitui a análise do seu caso."}]},
+  {"tipo": "cta", "titulo": "Vende a prazo <em>no Simples?</em>",
+   "texto": "A Corrêa Sales calcula o DAS da sua empresa e mostra quanto separar a cada venda.",
+   "botao": "MANDA DIAGNÓSTICO NO DIRECT"}
+ ]
+}
